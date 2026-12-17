@@ -1,0 +1,82 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:23:31 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:23:31	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F510%2F5743&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_75105743
+#Name: J/MNRAS/510/5743
+#Title: Variable stars study with TESS (Balona, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/510/5743	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/510/5743	    IVOID of underlying data collection
+#INFO	creator=Balona L.A.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.510.5743B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/510/5743	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.75105743	    Dataset identifier that can be used for citation
+#INFO	publication_date=2025-02-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_510_5743_tablea1:
+#Name: J/MNRAS/510/5743/tablea1
+#Title: *List of known roAp or roA stars even those not observed by TESS
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I9)	TESS Input Catalog identifier (ID_TIC)	[ucd=meta.id;meta.main]
+#Column	TESS	(a8)	Link to TESS Input catalog v8.2	[ucd=meta.ref.url]
+#Column	n_Name	(A1)	Indicates the star was not observed by TESS	[ucd=meta.note]
+#Column	Name	(a23)	Star name (Name)	[ucd=meta.id]
+#Column	VarType	(a23)	Variability class (Var_type) (1)	[ucd=meta.code.class;src.var]
+#Column	Freq	(F7.3)	Pulsation frequency (Freq)	[ucd=em.freq;src.var]
+#Column	Teff	(I5)	Effective temperature (Teff)	[ucd=phys.temperature.effective]
+#Column	LogL*	(A4)	Luminosity L* in solar units (LogL/Lsun)	[ucd=phys.luminosity]
+#Column	Prot	(a8)	? Rotation period	[ucd=time.period]
+#Column	SpType	(a17)	Spectral type (2)	[ucd=src.spType]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_MNRAS_510_5743_tablea2:
+#Name: J/MNRAS/510/5743/tablea2
+#Title: *Chemically peculiar stars known to be {delta} Scuti or {gamma} variables
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I9)	TESS Input Catalog identifier (ID_TIC)	[ucd=meta.id;meta.main]
+#Column	TESS	(a8)	Link to TESS Input catalog v8.2	[ucd=meta.ref.url]
+#Column	n_Name	(A1)	Indicates the star was not observed by TESS	[ucd=meta.note]
+#Column	Name	(a23)	Star name (Name)	[ucd=meta.id]
+#Column	VarType	(a21)	Variability class (Var_type) (1)	[ucd=meta.code.class;src.var]
+#Column	Teff	(I5)	Effective temperature (Teff)	[ucd=phys.temperature.effective]
+#Column	LogL*	(F5.2)	? Luminosity L* in solar units (LogL/Lsun)	[ucd=phys.luminosity]
+#Column	Prot	(F6.3)	? Rotation period	[ucd=time.period]
+#Column	SpType	(a17)	Spectral type (2)	[ucd=src.spType]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_MNRAS_510_5743_tablea3:
+#Name: J/MNRAS/510/5743/tablea3
+#Title: List of new roAp and roA stars unreported TESS stars with Teff > 6000 K and with at least one frequency peak higher than 60 d^-1^
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I9)	TESS Input Catalog identifier (ID_TIC)	[ucd=meta.id;meta.main]
+#Column	TESS	(a8)	Link to TESS Input catalog v8.2	[ucd=meta.ref.url]
+#Column	Name	(a25)	Star name (Name)	[ucd=meta.id]
+#Column	VarType	(a24)	Variability class (Var_type) (1)	[ucd=meta.code.class;src.var]
+#Column	n_VarType	(A1)	Variable types note signifies stars with ratio S/N < 5	[ucd=meta.note]
+#Column	Freq	(F7.3)	Pulsation frequency (Freq)	[ucd=em.freq;src.var]
+#Column	Teff	(I5)	Effective temperature (Teff)	[ucd=phys.temperature.effective]
+#Column	LogL*	(F5.2)	Luminosity L* in solar units (LogL/Lsun)	[ucd=phys.luminosity]
+#Column	Prot	(F7.3)	? Rotation period	[ucd=time.period]
+#Column	SpType	(a13)	Spectral type (2)	[ucd=src.spType]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]

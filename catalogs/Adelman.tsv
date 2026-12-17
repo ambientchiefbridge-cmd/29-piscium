@@ -1,0 +1,80 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T18:02:45 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T18:02:45	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BAS%2F132%2F93&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_41320093
+#Name: J/A+AS/132/93
+#Title: Hipparcos photometry of CP stars (Adelman 1998)
+#INFO	ivoid=ivo://cds.vizier/j/a+as/132/93	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+as/132/93	    IVOID of underlying data collection
+#INFO	creator=Adelman S.J.	    First author or institution
+#INFO	cites=bibcode:1998A&AS..132...93A	    Article or Data origin sources
+#INFO	journal=A&AS	    Journal name
+#INFO	original_date=1998	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+AS/132/93	    Dataset landing page
+#INFO	publication_date=2017-11-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_AS_132_93_table1:
+#Name: J/A+AS/132/93/table1
+#Title: Hipparcos HgMn star photometry
+#Column	_r	(F4.1)	Distance from center (000.4560-03.0275)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	HR/HD	(a9)	HR (Cat. <V/50>) or HD (Cat. <III/135>) number	[ucd=meta.id]
+#Column	HIP	(I6)	Hipparcos (Cat. <I/239>) number	[ucd=meta.id;meta.main]
+#Column	HIP_data	(A8)	Link to all parameters supplied by the results of the <%E 1239|Hipparcos> mission	[ucd=pos.eq.dec;meta.main]
+#Column	Hmag	(F7.4)	Average Hipparcos magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_Hmag	(F7.4)	rms uncertainty on mag	[ucd=stat.error]
+#Column	Amp	(F5.2)	Amplitude	[ucd=src.var.amplitude]
+#Column	Comm	(a16)	Comments	[ucd=meta.note]
+#Column	Simbad	(A6)	Simbad column added by the CDS	[ucd=meta.ref]
+#Column	_RA	(F8.4)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F8.4)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec]
+_r	recno	HR/HD	HIP	HIP_data	Hmag	e_Hmag	Amp	Comm	Simbad	_RA	_DE
+arcsec	 	 	 	 	mag	mag	mag	 	 	deg	deg
+----	--------	---------	------	--------	-------	-------	-----	----------------	------	--------	--------
+ 0.0	     105	HR 9087  	   145	HIP_data	 5.0831	 0.0006	 0.02	                	Simbad	000.4560	-03.0275
+
+#Table	J_A_AS_132_93_table2:
+#Name: J/A+AS/132/93/table2
+#Title: Hipparcos Am star photometry
+#Column	_r	(F4.1)	Distance from center (000.4560-03.0275)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	HD	(I6)	HD (Cat. <III/135>) number	[ucd=meta.id]
+#Column	n_HD	(A1)	[*] Note on the variability of the star (1)	[ucd=meta.note]
+#Column	HIP	(I6)	Hipparcos (Cat. <I/239>) number	[ucd=meta.id;meta.main]
+#Column	HIP_data	(A8)	Link to all parameters supplied by the results of the <%E 1239|Hipparcos> mission	[ucd=pos.eq.dec;meta.main]
+#Column	Hmag	(F7.4)	Average Hipparcos magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_Hmag	(F7.4)	rms uncertainty on mag	[ucd=stat.error]
+#Column	Amp	(F5.2)	Amplitude	[ucd=src.var.amplitude]
+#Column	Per	(F8.5)	? Period	[ucd=time.period]
+#Column	Simbad	(A6)	Simbad column added by the CDS	[ucd=meta.ref]
+#Column	_RA	(F8.4)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F8.4)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec]
+#Table	J_A_AS_132_93_table3:
+#Name: J/A+AS/132/93/table3
+#Title: Hipparcos magnetic CP star photometry
+#Column	_r	(F4.1)	Distance from center (000.4560-03.0275)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	HD	(I6)	HD (Cat. <III/135>) number	[ucd=meta.id]
+#Column	n_HD	(A1)	[*] Note on the variability of the star (1)	[ucd=meta.note]
+#Column	HIP	(I6)	Hipparcos (Cat. <I/239>) number	[ucd=meta.id;meta.main]
+#Column	HIP_data	(A8)	Link to all parameters supplied by the results of the <%E 1239|Hipparcos> mission	[ucd=pos.eq.dec;meta.main]
+#Column	Hmag	(F7.4)	Average Hipparcos magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_Hmag	(F7.4)	rms uncertainty on mag	[ucd=stat.error]
+#Column	Amp	(F5.2)	Amplitude	[ucd=src.var.amplitude]
+#Column	Per	(F8.5)	? Period	[ucd=time.period]
+#Column	Simbad	(A6)	Simbad column added by the CDS	[ucd=meta.ref]
+#Column	_RA	(F8.4)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F8.4)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec]

@@ -1,0 +1,7 @@
+sector,product,url,sha256,centerX,centerY,n
+42,tp,https://archive.stsci.edu/missions/tess/tid/s0042/0000/0002/8715/3570/tess2021232031932-s0042-0000000287153570-0213-s_tp.fits,49c5ae5a5082028a0d1db5f9fa3485d09cc917158a5522ed8a1239a17caa9841,5.260570597178457,9.443433768690511,11459
+42,q42,https://archive.stsci.edu/hlsps/qlp/s0042/0000/0002/8715/3570/hlsp_qlp_tess_ffi_s0042-0000000287153570_tess_v01_llc.fits,ed0f06349b57afb17f39182052e7ed9413e0d7b66e12b048454d4bffd41a00a1,,,3534
+42,tars_42,https://archive.stsci.edu/hlsps/tars/sec_42_cam_2_ccd_4/hlsp_tars_tess_ffi_s0042-0000000287153570_tess_v01_lc.fits,5c8d16c5612b1e17c5ede35091f9456f315a8f3e6cb0d219024147e2834cefe3,,,2575
+70,cut70,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=0.456&dec=-3.0275&y=23&x=13&units=px&sector=70,f86c16a131ae0caf48df5fabaa8672be91b482089e3f76e86a6638064ce8f675,5.9993992868664,11.004480800075,9635
+70,q70,https://archive.stsci.edu/hlsps/qlp/s0070/0000/0002/8715/3570/hlsp_qlp_tess_ffi_s0070-0000000287153570_tess_v01_llc.fits,e3c2558cd3f7acd68dc958a252b2f9b3e70657ffaf20410e498901986631f17c,,,10730
+70,tars_70,https://archive.stsci.edu/hlsps/tars/sec_70_cam_1_ccd_1/hlsp_tars_tess_ffi_s0070-0000000287153570_tess_v01_lc.fits,397aad1a2fd94807b60f4d185cb049864081ef9b40501920d61c07348dbb6a30,,,9635

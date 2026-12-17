@@ -1,0 +1,64 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:23:31 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:23:32	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F924%2F117&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_19240117
+#Name: J/ApJ/924/117
+#Title: Rotation signature of TESS B-type stars (Barraza+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/apj/924/117	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/924/117	    IVOID of underlying data collection
+#INFO	creator=Barraza L.F.	    First author or institution
+#INFO	cites=bibcode:2022ApJ...924..117B	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/924/117	    Dataset landing page
+#INFO	publication_date=2023-11-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_ApJ_924_117_table1:
+#Name: J/ApJ/924/117/table1
+#Title: List of 160 TESS B-type stars
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I9)	[12359289/469906369] TIC ID	[ucd=meta.id;meta.main]
+#Column	Teff	(I7)	[9012/42000]? Effective temperature from Balona+ (2019, J/MNRAS/485/3457)	[ucd=phys.temperature.effective]
+#Column	Gmag	(F7.3)	[-4.54/1.74]? Gaia DR2 G-band magnitude (2)	[ucd=phot.mag;em.opt]
+#Column	BP-RP	(F7.3)	[-0.36/3.16]? Gaia BP-RP color index (2)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	Sectors	(a38)	TESS Sectors	[ucd=phys.area;instr]
+#Column	Prot	(A1)	Display the rotation periods for this star (link to Table 2)	[ucd=meta.ref.url]
+#Column	B20	(I3)	Display data from Balona & Ozuyar (2020, J/MNRAS/493/5871)	[ucd=meta.ref.url]
+#Column	P19	(I3)	Display data from Pedersen+ (2019, J/ApJ/872/L9)	[ucd=meta.ref.url]
+#Column	B19	(A3)	Display data from Balona+ (2019, J/MNRAS/485/3457)	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_ApJ_924_117_table2:
+#Name: J/ApJ/924/117/table2
+#Title: TESS B-type stars with rotation periodicity from the combined analysis of fast Fourier transform (FFT), Lomb-Scargle, and Wavelet
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I9)	[12359289/469906369] TIC ID	[ucd=meta.id;meta.main]
+#Column	ProtB19	(F6.3)	[0.34/5.21]? rotation period (P'_rot_) from Balona+ (2019, J/MNRAS/485/3457) (1)	[ucd=time.period]
+#Column	Prot	(F9.6)	[0.32/5.2] Rotation period from this work	[ucd=time.period]
+#Column	e_Prot	(F9.6)	[0/0.008] Prot uncertainty	[ucd=stat.error]
+#Column	LSP	(I3)	[49/100] Level of signature persistence	[ucd=stat.fit.param]
+#Column	Tspan	(I3)	[25/362] Effective time span	[ucd=time.interval]
+#Column	Ncyc	(F6.1)	[8.4/1042.8] Effective number of cycles from our analysis	[ucd=meta.number]
+#Column	ClB19	(a11)	Classification from Balona+ (2019, J/MNRAS/485/3457)	[ucd=src.class]
+#Column	ClP19	(a21)	Classification from Pedersen+ (2019, J/ApJ/872/L9)	[ucd=src.class]
+#Column	Note	(A1)	Note (2)	[ucd=meta.note]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]

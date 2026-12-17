@@ -1,0 +1,50 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:51:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:51:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F407%2F631&-c=0.45603+-3.02751&-c.rs=90&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=90.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_34070631
+#Name: J/A+A/407/631
+#Title: Catalogue of stellar effective magnetic fields (Bychkov+, 2003)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/407/631	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/407/631	    IVOID of underlying data collection
+#INFO	creator=Bychkov V.D.	    First author or institution
+#INFO	cites=bibcode:2003A&A...407..631B	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/407/631	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.34070631	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-02-01	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_407_631_tablea1:
+#Name: J/A+A/407/631/tablea1
+#Title: The catalogue
+#Column	_r	(F4.1)	Distance from center (000.4560-03.0275)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	HD	(a10)	Name of a star	[ucd=meta.id;meta.main]
+#Column	SpType	(a9)	MK Spectral type	[ucd=src.spType]
+#Column	o_<Be>	(I3)	Number of B_e_ measurements	[ucd=meta.number]
+#Column	<Be>	(F7.1)	? Averaged quadratic field (gauss)	[ucd=phys.magField]
+#Column	e_<Be>	(F6.1)	? rms standard error of <B_e> (gauss)	[ucd=stat.error]
+#Column	chi2	(F7.2)	? chi^2 for a single degree of freedom	[ucd=stat.fit.chi2]
+#Column	Method	(A3)	Method of B_e_ determination (1)	[ucd=meta.code;obs]
+#Column	Refs	(a104)	Up to 31 references, as comma-separated numbers detailed in file "refs.dat"	[ucd=meta.ref]
+#Column	Notes	(a29)	Notes and comments	[ucd=meta.note]
+#Column	_RA	(F8.4)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F8.4)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+_r	recno	HD	SpType	o_<Be>	<Be>	e_<Be>	chi2	Method	Refs	Notes	_RA	_DE
+arcsec	 	 	 	 	10-4T	10-4T	 	 	 	 	deg	deg
+----	--------	----------	---------	---	-------	------	-------	---	--------------------------------------------------------------------------------------------------------	-----------------------------	--------	--------
+ 0.0	     774	    224926	B7III    	  4	   47.2	 168.8	   0.10	Hl 	37                                                                                                      	                             	000.4560	-03.0275
+

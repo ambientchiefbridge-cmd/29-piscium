@@ -1,0 +1,59 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:23:35 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:23:35	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F468%2F2745&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_74682745
+#Name: J/MNRAS/468/2745
+#Title: Rotational properties of mCP stars (Netopil, 2017)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/468/2745	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/468/2745	    IVOID of underlying data collection
+#INFO	creator=Netopil M.	    First author or institution
+#INFO	cites=bibcode:2017MNRAS.468.2745N	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/468/2745	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74682745	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_468_2745_table1:
+#Name: J/MNRAS/468/2745/table1
+#Title: Rotational properties of chemically peculiar stars
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(a15)	Main Identifier	[ucd=meta.id;meta.main]
+#Column	RensonID	(I5)	? ID - Renson & Manfroid, 2009, Cat. III/260 Renson NNNNN in simbad	[ucd=meta.id]
+#Column	RAJ2000	(F9.5)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	SpType	(a15)	? Spectral type	[ucd=src.spType]
+#Column	Per	(F8.3)	Period	[ucd=time.period]
+#Column	f_Per	(A8)	Source of Period (1)	[ucd=meta.code]
+#Column	Vmag	(F5.2)	Visual magnitude	[ucd=phot.mag;em.opt.V]
+#Column	E(B-V)	(F5.2)	? Interstellar reddening	[ucd=phot.color.excess]
+#Column	logTeff	(F6.3)	? Mean effective temperature	[ucd=phys.temperature.effective;stat.mean]
+#Column	e_logTeff	(F6.3)	? Error on logTeff	[ucd=stat.error;phys.temperature.effective]
+#Column	o_logTeff	(I1)	? Number of individual Teff values	[ucd=meta.number]
+#Column	logL	(F5.2)	? Luminosity	[ucd=phys.luminosity]
+#Column	e_logL	(F5.2)	? Error on logL	[ucd=stat.error]
+#Column	Mass	(F5.2)	? Mass	[ucd=phys.mass]
+#Column	e_Mass	(F5.2)	? Error on Mass	[ucd=stat.error;phys.mass]
+#Column	Veq	(I3)	? Equatorial velocity	[ucd=phys.veloc;pos.eq]
+#Column	e_Veq	(I2)	? Error on Veq	[ucd=stat.error]
+#Column	v/vcrit	(F5.2)	? Ratio Veq / critical equatorial velocity	[ucd=phys.veloc;arith.diff]
+#Column	e_v/vcrit	(F5.2)	? Error on v/vcrit	[ucd=stat.error]
+#Column	sini	(F6.2)	? Sinus of rotational axis inclination (2)	[ucd=src.orbital.inclination]
+#Column	e_sini	(F6.2)	? Error on sini	[ucd=stat.error]
+#Column	logBR2	(F5.2)	? Magnetic flux, corrected by (R/Rz)^2	[ucd=phot.flux]
+#Column	f_logBR2	(I1)	? Source of magnetic field strength (3)	[ucd=meta.code]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>29 Piscium · A test across 63 spectral regions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#152c3d;font:16px/1.55 "Segoe UI",Arial,sans-serif}
+main{max-width:950px;margin:auto;padding:38px 24px 64px}
+h1,h2,strong{font-family:Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:-.035em}
+h1{font-size:clamp(46px,7vw,74px);margin:22px 0 14px}h2{font-size:clamp(27px,4vw,33px);margin:0 0 12px}
+header{margin:0 0 24px}header p{max-width:735px;font-size:18px;margin:8px 0}p{margin:12px 0}
+small,.muted,footer{color:#465f68;font-size:14px} .top,.label{color:#0b7068;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.top,.flex{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.top{border-bottom:1px solid #a8bab7;padding-bottom:14px}
+section{padding:28px 0 22px;border-bottom:1px solid #b9c7c4}
+.dark{background:#112e43;border-radius:14px;color:#fdfcf3;padding:24px 28px 18px}.dark small,.dark .muted{color:#c8d8db}
+.dark .label,.dark b{color:#86e0c6}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{margin:20px 0 15px;border-top:1px solid #406070;padding-top:16px}
+strong{display:block;font-variant-numeric:tabular-nums;font-size:clamp(30px,4.7vw,46px);margin:7px 0 10px}
+input{width:100%;accent-color:#0d766e;margin:9px 0;cursor:pointer}.dark input{accent-color:#7eebc6}
+button,select{border:1px solid #8ba8a4;font:inherit;color:inherit;background:#fffef8;font-size:14px;padding:7px 10px;border-radius:6px;cursor:pointer;max-width:100%}
+.dark button{border-color:#587687;background:#193c51}.dark p{margin:13px 0 0}
+svg{width:100%;display:block;margin:8px 0 0}
+.graph{background:#fffefa;border-radius:12px;padding:18px 20px 12px;border:1px solid #d3dcd7}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}
+.legend span:before{content:"";display:inline-block;width:19px;margin-right:7px;vertical-align:middle;border-bottom:3px solid #00736e}
+.legend span+span:before{border-bottom:3px dashed #b44b20}.bar{display:grid;align-items:center;gap:10px;grid-template-columns:minmax(137px,auto) 1fr 48px;font-size:14px;margin:12px 0}
+.bar div,.bar i{display:block;height:10px;border-radius:3px;background:#dde6df}.bar i{background:#16776c}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+footer{padding-top:20px}a{color:#12675f;text-underline-offset:3px} .controls{margin-bottom:14px} .graph .muted{margin:0}
+@media(max-width:700px){main{padding:21px 16px 40px}.pair{grid-template-columns:auto;gap:15px}.card{margin:8px 0 0;padding:10px 0}.dark,.graph{padding:16px}.dark .flex{gap:7px}.dark input{margin:12px 0}.top{gap:3px}strong{font-size:34px}.bar{font-size:13px;gap:6px;grid-template-columns:128px 1fr 46px}.graph{padding:14px 10px}.graph .flex{gap:6px}header p{font-size:16px}.controls select{font-size:13px}}
+.selection{margin-top:14px} .selection button[aria-pressed=true]{background:#00736e;color:white;border-color:#00736e}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:5px;margin:14px 0}
+#grid button{padding:8px 0;font-variant-numeric:tabular-nums;line-height:1.35}
+#grid button:hover,#grid button:focus-visible{outline:2px solid #112e43}
+#grid small{color:inherit} #grid .good{background:#d5ece1;border-color:#bad8ca;color:#09584b}
+#grid .neutral{background:#e9edf0;color:#394e58;border-color:#d3dcde}
+#grid .bad{background:#f6e3d5;border-color:#e6cdbf;color:#874326}
+#detail{font-size:15px;min-height:3.3em}.call{border-left:3px solid #17786d;padding-left:15px}
+</style>
+<main>
+<div class="top"><span>Spectroscopy &nbsp; / &nbsp; Study 17</span><span>HD 224926 &nbsp; · &nbsp; 2004–2026</span></div>
+<header><h1>29 Piscium</h1><p>Both waves return in 38 more regions of the spectrum. The timing agrees with the original six lines, and the second wave improves the prediction on 30 of 32 nights at Paranal.</p></header>
+<section class="dark">
+<div class="flex"><div class="label">Periods at the last spectrum · 8 Dec 2026</div>
+<div><label for="set">Line set &nbsp;</label><select id="set" style="color:#142c3e"><option value="metals">All 44 metal regions</option><option value="new">38 additional regions</option><option value="isolated">20 isolated lines</option></select></div></div>
+<div class="pair">
+<div class="card"><b>Wave A</b><strong id="pa"></strong><small id="ra"></small></div>
+<div class="card"><b>Wave B</b><strong id="pb"></strong><small id="rb"></small></div></div>
+<p class="muted">Ranges span the middle 95% of 700 fits resampling complete years, given the selected frequencies and a smooth drift. These are local estimates. Missing cycles or a different drift law could move both outside these ranges.</p></section>
+<section>
+<h2>Which parts of the spectrum carry the signal?</h2>
+<p>Each tile shows one wavelength in angstroms and the reduction in prediction error for both waves combined. Select a wavelength to see what the second wave adds. The same observing dates enter every tile.</p>
+<div class="selection flex" id="tabs"></div><div id="grid"></div>
+<div id="detail" class="call" aria-live="polite"></div>
+<small>Green indicates improvement from both the pair and the addition of B. Gray indicates improvement over a static profile with A alone doing at least as well. Orange marks a loss against a static profile. The combined result uses the mean profile before scoring, which reduces noise in weak lines.</small>
+</section>
+<section>
+<h2>How a wave moves through a spectral line</h2>
+<p>Rotation spreads light across a range of velocities. When the star’s gas moves locally, a small distortion can travel across the line. Change the phase to follow it, then compare the competing explanations.</p>
+<div class="graph">
+<div class="flex controls"><select id="term" aria-label="Signal"><option value="A">Wave A</option><option value="B">Wave B</option></select>
+<select id="kind" aria-label="Physical model"><option value="common 22">Horizontal motion</option><option value="rotating line depth x3">Three rotating bands</option><option value="empirical">Empirical shape</option><option value="rigid shift">Whole line shifts</option></select></div>
+<div class="legend"><span>Predicted from La Silla</span><span>Fitted at Paranal</span></div>
+<svg id="graph" role="img" aria-label="Predicted and measured sinusoidal components of the spectrum by velocity"></svg>
+<div class="flex"><label for="phase">Phase &nbsp;<b id="portion"></b></label><small>One full cycle →</small></div>
+<input type="range" id="phase" min="0" max="100" value="16">
+<p class="muted">The curves show fitted components of the 20 selected lines in parts per million of the local continuum. The vertical scale changes between waves. Each component is shown separately.</p>
+</div>
+</section>
+
+<section>
+<h2>Can rotating patches explain both periods?</h2>
+<p>On the 20 isolated lines, a shared velocity wave reduces error by <b>60.1%</b>. Three rotating bands of line strength reach <b>58.5%</b>. That small gap alone leaves both explanations open.</p>
+<p>The difficulty for long-lived patches is shear. Widely separated latitudes can rotate at different rates. But a broad patch stretches as it travels, and a narrow one may cover too little of the star. The bars show the largest fraction of the two observed patterns that the tested bands could jointly supply, under a smooth rotation law.</p>
+<div class="bar"><span>1 year</span><div><i style="width:100%"></i></div><b>≥100%</b></div>
+<div class="bar"><span>3 years</span><div><i style="width:43.8%"></i></div><b>43.8%</b></div>
+<div class="bar"><span>10 years</span><div><i style="width:13.1%"></i></div><b>13.1%</b></div>
+<div class="bar"><span>22.5 years</span><div><i style="width:5.84%"></i></div><b>5.8%</b></div>
+<p class="muted">An optimistic model limit under assumptions about latitude, line strength and phase coherence. The percentages refer to amplitude. They cannot measure the probability of spots. Short-lived or repeatedly formed patterns could escape this test.</p>
+</section>
+<section><h2>Why the second timing remains tentative</h2>
+<p>Both Chilean observatories observe at similar local hours. Their measurements fit a 7.90-hour alternative almost as well. When both alternatives compete in NASA’s TESS brightness measurements, only the 11.79-hour signal transfers consistently between the two visits. Predictions for the earliest and latest years remain sensitive to the timing law.</p>
+</section>
+<footer>312 spectra · 137 observing dates · 63 spectral regions · 2 TESS visits<br>
+<a href="README.md">Methods and interpretation</a> &nbsp;·&nbsp; <a href="ranges.csv">Timing fits</a> &nbsp;·&nbsp; <a href="transfer.csv">Site comparison</a> &nbsp;·&nbsp; <a href="shear.csv">Rotation test</a></footer>
+</main>
+<script>
+const D=@DATA@, $=id=>document.getElementById(id);
+function hms(t){let a=Math.round(10*t)/10;return Math.floor(a/3600)+'h '+String(Math.floor(a/60)%60).padStart(2,'0')+'m '+(a%60).toFixed(1).padStart(4,'0')+'s'}
+function render(){
+ for(const k of ['a','b']){
+ const r=D.ranges.find(r=>r.group===$('set').value&&r.term.toLowerCase()===k);
+ $('p'+k).textContent=hms(r.value);$('r'+k).textContent=hms(r.lo)+' – '+hms(r.hi)
+ }}
+function msg(r){const delta=r.b-r.a;$('detail').textContent=r.wave+' Å  ·  A alone '+r.a.toFixed(1)+'%  ·  Both waves '+r.b.toFixed(1)+'%  ·  Adding B '+(delta>0?'improves':'lowers')+' the score by '+Math.abs(delta).toFixed(1)+' percentage points.'}
+function grid(group){
+ for(let b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.group===group);
+ $('grid').replaceChildren();
+ let rows=D.tests.filter(r=>r.group===group);
+ for(const r of rows){let b=document.createElement('button');b.innerHTML='<small>'+r.wave.toFixed(1)+'</small><br><b>'+r.b.toFixed(1)+'%</b>';b.className=r.b<=0?'bad':r.b>r.a?'good':'neutral';b.onclick=b.onfocus=()=>msg(r);$('grid').appendChild(b)}
+ msg(rows[0])
+}
+for(let [tag,label] of Object.entries({new:'Additional (38)',core:'Original (6)',helium:'Helium (12)',hydrogen:'Hydrogen (4)',other:'Ca and Na (3)'})){let b=document.createElement('button');b.textContent=label;b.dataset.group=tag;b.onclick=()=>grid(tag);$('tabs').appendChild(b)}
+function chart(){
+ let a=$('term').value, phase=$('phase').value/100, data=D.shapes[a+$('kind').value],svg=$('graph'),w=svg.clientWidth||600,h=w<500?225:275,l=50,r=w-11,b=h-39,t=26,s=a==='A'?1500:900;
+ let X=v=>l+(v+55)/138*(r-l), Y=v=>(b+t)/2-v/s*(b-t)/2;
+ let txt=(x,y,str,align='middle')=>'<text font-size="12" fill="#465f68" x="'+x+'" y="'+y+'" text-anchor="'+align+'">'+str+'</text>';
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);
+ let g=txt(0,13,'Line residual (ppm)','start')+txt((l+r)/2,h-1,'Velocity (km/s)');
+ for(let y of [-s,-s/2,0,s/2,s])g+='<path stroke="'+(y?'#d6e0df':'#a2b4b8')+'" d="M'+l+' '+Y(y)+'H'+r+'"/>'+txt(l-6,Y(y)+4,y,'end');
+ for(let v of [-50,-20,10,40,70])g+=txt(X(v),b+17,v);
+ let angle=phase*Math.PI*2;
+ for(let i of [0,2]){
+ let path=data.map((d,j)=>(j?'L':'M')+X(-55+3*j)+' '+Y(d[i]*Math.sin(angle)+d[i+1]*Math.cos(angle))).join(' ');
+ g+='<path fill="none" stroke-width="2.7" stroke-linejoin="round" stroke="'+(i?'#b44b20':'#00736e')+'" stroke-dasharray="'+(i?'7 4':'none')+'" d="'+path+'"/>'}
+ svg.innerHTML=g;$('portion').textContent=phase.toFixed(2)
+}
+
+$('set').oninput=render;
+for(let id of ['phase','kind','term'])$(id).oninput=chart;
+window.addEventListener('resize',chart);grid('new');render();chart();
+</script></html>

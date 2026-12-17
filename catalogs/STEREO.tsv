@@ -1,0 +1,108 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:23:41 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:23:41	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F420%2F757&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_74200757
+#Name: J/MNRAS/420/757
+#Title: STEREO magnetic chemically peculiar stars (Wraight+, 2012)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/420/757	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/420/757	    IVOID of underlying data collection
+#INFO	creator=Wraight K.T.	    First author or institution
+#INFO	cites=bibcode:2012MNRAS.420..757W	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2012	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/420/757	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74200757	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-01-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_420_757_table1:
+#Name: J/MNRAS/420/757/table1
+#Title: Basic properties of the CP2 and CP4 stars identified as constant or for which the quality of the data prevented the detection of any variability
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(a15)	Name	[ucd=meta.id]
+#Column	R09	(I5)	Identification number by Renson & Manfroid (2009A&A...498..961R, Cat. III/260, <Renson NNNNN> in Simbad)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Vmag	(F5.2)	Average V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	SpType	(a11)	MK spectral type from Renson & Manfroid 2009A&A...498..961R, Cat. III/260)	[ucd=src.spType]
+#Column	Class	(A4)	CP classification (G3)	[ucd=meta.code.class]
+#Column	vsini	(F5.1)	? Average projected rotational velocity	[ucd=phys.veloc.rotat;stat.mean]
+#Column	e_vsini	(F4.1)	? rms uncertainty on vsini	[ucd=stat.error;phys.veloc.rotat]
+#Column	o_vsini	(I1)	[1/6]? Number of averaged vsini	[ucd=meta.number]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_MNRAS_420_757_table2:
+#Name: J/MNRAS/420/757/table2
+#Title: Basic properties of the CP2 and CP4 stars identified as constant or probably constant after the individualised analysis
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(a15)	Name	[ucd=meta.id]
+#Column	R09	(I5)	Identification number by Renson & Manfroid (2009A&A...498..961R, Cat. III/260)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Vmag	(F5.2)	Average V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	SpType	(a13)	MK spectral type from Renson & Manfroid (2009A&A...498..961R, Cat. III/260)	[ucd=src.spType]
+#Column	Class	(A4)	CP classification (G3)	[ucd=meta.code.class]
+#Column	Per	(F7.4)	? Period	[ucd=time.period]
+#Column	e_Per	(F7.4)	? rms uncertainty on Per	[ucd=stat.error]
+#Column	Rem	(A3)	[WBSC ] Analysis remark (G1)	[ucd=meta.note]
+#Column	r_Plit	(A3)	Reference for literature period (G2)	[ucd=meta.ref;pos.frame]
+#Column	Plit	(F7.4)	? Literature period	[ucd=time.period]
+#Column	vsini	(F5.1)	? Average projected rotational velocity	[ucd=phys.veloc.rotat;stat.mean]
+#Column	e_vsini	(F4.1)	? rms uncertainty on vsini	[ucd=stat.error;phys.veloc.rotat]
+#Column	o_vsini	(I1)	[1/5]? Number of averaged vsini	[ucd=meta.number]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+_r	recno	Name	R09	RAJ2000	DEJ2000	Vmag	SpType	Class	Per	e_Per	Rem	r_Plit	Plit	vsini	e_vsini	o_vsini	Simbad
+arcsec	 	 	 	deg	deg	mag	 	 	d	d	 	 	d	km/s	km/s	 	
+-----	--------	---------------	-----	---------	---------	-----	-------------	----	-------	-------	---	---	-------	-----	----	-	------
+ 0.04	       1	HD 224926      	61680	000.45603	-03.02750	 5.12	B8,He-weak,Mn	CP4 	 3.1604	 0.0036	BW 	   	       	 67.5	 6.4	2	Simbad
+
+#Table	J_MNRAS_420_757_table3:
+#Name: J/MNRAS/420/757/table3
+#Title: Properties of the CP2 and CP4 stars identified as photometrically variable
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(a15)	Name	[ucd=meta.id]
+#Column	R09	(I5)	Identification number by Renson & Manfroid (2009A&A...498..961R, Cat. III/260)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Vmag	(F5.2)	Average V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	SpType	(a13)	MK spectral type from Renson & Manfroid (2009A&A...498..961R, Cat. III/260)	[ucd=src.spType]
+#Column	Class	(A4)	CP classification (G3)	[ucd=meta.code.class]
+#Column	Per	(F7.4)	Period	[ucd=time.period]
+#Column	e_Per	(F7.4)	rms uncertainty on Per	[ucd=stat.error]
+#Column	Per2	(F7.4)	? Second period	[ucd=time.period]
+#Column	e_Per2	(F7.4)	? rms uncertainty on Per2	[ucd=stat.error]
+#Column	Per3	(F7.4)	? Third period	[ucd=time.period]
+#Column	e_Per3	(F7.4)	? rms uncertainty on Per3	[ucd=stat.error]
+#Column	MJD	(F9.3)	? MJD of the epoch for the first recorded maximum	[ucd=time.epoch]
+#Column	Rem	(A3)	[WBS* ] Analysis remark (G1)	[ucd=meta.note]
+#Column	Plit	(a40)	Reference for literature period with literature period(s) (G2)	[ucd=time.period]
+#Column	r_Bl	(A1)	Reference for literature magnetic field (G2)	[ucd=meta.ref;pos.frame]
+#Column	Bl	(I4)	? Literature magnetic field, Gauss	[ucd=phys.magField]
+#Column	vsini	(F5.1)	? Average projected rotational velocity	[ucd=phys.veloc.rotat;stat.mean]
+#Column	e_vsini	(F4.1)	? rms uncertainty on vsini	[ucd=stat.error;phys.veloc.rotat]
+#Column	o_vsini	(I1)	[1/5]? Number of averaged vsini	[ucd=meta.number]
+#Column	Teff	(I5)	? Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I4)	? rms uncertainty on Teff	[ucd=stat.error;phys.temperature.effective]
+#Column	o_Teff	(I2)	[1/99]? Number of averaged temperature (99 when Teff from Netopil et al., 2008A&A...491..545N)	[ucd=meta.number]
+#Column	logL	(F5.2)	? Luminosity	[ucd=phys.luminosity]
+#Column	e_logL	(F5.2)	? rms uncertainty on logL	[ucd=stat.error]
+#Column	n_logL	(A1)	[ZT] ZAMS or TAMS stage (1)	[ucd=meta.note]
+#Column	Mass	(F5.2)	? Mass	[ucd=phys.mass]
+#Column	e_Mass	(F5.2)	? rms uncertainty on Mass	[ucd=stat.error;phys.mass]
+#Column	tau	(F5.2)	[0/1]? Fractional age {tau} (fraction of main sequence lifetime completed) (1)	[ucd=time.age]
+#Column	e_tau	(F5.2)	? rms uncertainty on tau	[ucd=stat.error]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

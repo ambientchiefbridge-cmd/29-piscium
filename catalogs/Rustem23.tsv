@@ -1,0 +1,51 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T18:02:45 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T18:02:45	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2Fother%2FRAA%2F23.I5024&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_1040002316
+#Name: J/other/RAA/23.I5024
+#Title: Catalog of magnetic stars (Rustem+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/other/raa/23.i5024	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/other/raa/23.i5024	    IVOID of underlying data collection
+#INFO	creator=Rustem A.	    First author or institution
+#INFO	cites=bibcode:2023RAA....23i5024R	    Article or Data origin sources
+#INFO	journal=RAA	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/other/RAA/23.I5024	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/dx/cdktface	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-02-10	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_other_RAA_23_I5024_tablea1:
+#Name: J/other/RAA/23.I5024/tablea1
+#Title: The whole catalog for 1783 magnetic stars
+#Column	_r	(F4.1)	Distance from center (000.4560-03.0275)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(a23)	Name	[ucd=meta.id;meta.main]
+#Column	HD	(I6)	? HD Number	[ucd=meta.id]
+#Column	m_HD	(a5)	Multiplicity index on HD	[ucd=meta.code.multip]
+#Column	RAJ2000	(F8.4)	? Rigth ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F8.4)	? Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	SpType	(a24)	Spectral Type	[ucd=src.spType]
+#Column	<Be>	(I5)	Mean longitudinal magnetic field	[ucd=phys.magField]
+#Column	e_<Be>	(I4)	? Mean longitudinal magnetic field rms error	[ucd=stat.error]
+#Column	chi2/n	(F9.3)	? Statistical deviation chi^2^/n	[ucd=stat.fit.chi2]
+#Column	Method	(a9)	Calculation method	[ucd=meta.note]
+#Column	Counts	(I3)	Observational counts	[ucd=meta.number]
+#Column	SimbadName	(a23)	Simbad column added by the CDS	[ucd=meta.id]
+_r	recno	Name	HD	m_HD	RAJ2000	DEJ2000	SpType	<Be>	e_<Be>	chi2/n	Method	Counts	SimbadName
+arcsec	 	 	 	 	deg	deg	 	gauss	gauss	 	 	ct	
+----	--------	-----------------------	------	-----	--------	--------	------------------------	-----	----	---------	---------	---	-----------------------
+ 0.1	    1298	* 29 Psc               	224926	     	000.4560	-03.0275	B7III-IV                	   47	 169	    0.097	H1 Balmer	  4	* 29 Psc
+

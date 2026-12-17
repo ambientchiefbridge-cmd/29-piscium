@@ -1,0 +1,73 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:23:39 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:23:39	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F485%2F3457&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_74853457
+#Name: J/MNRAS/485/3457
+#Title: Rotational modulation in TESS B stars (Balona+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/485/3457	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/485/3457	    IVOID of underlying data collection
+#INFO	creator=Balona L.A.	    First author or institution
+#INFO	cites=bibcode:2019MNRAS.485.3457B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/485/3457	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74853457	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_485_3457_table1:
+#Name: J/MNRAS/485/3457/table1
+#Title: List of B stars observed by TESS
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(I9)	TIC star name (NNNNNNNNN)	[ucd=meta.id;meta.main]
+#Column	OName	(a15)	Other name	[ucd=meta.id]
+#Column	VarType	(a14)	Assigned variability type (GCVS type in parenthesis from Samus et al. 2017ARep...61...80S, Cat. B/gcvs)	[ucd=meta.note;src.var]
+#Column	Vmag	(F6.3)	Apparent V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	nurot	(F6.3)	? Presumed rotational frequency (in cycles/d)	[ucd=em.freq;src.var]
+#Column	Arot	(I5)	? Amplitude of the periodogram peak	[ucd=src.var.amplitude]
+#Column	S/N	(I3)	? Signal to noise ratio of the periodogram peak	[ucd=meta.note]
+#Column	NH	(I1)	? Number of visible harmonics	[ucd=meta.number]
+#Column	ve	(I3)	? Derived equatorial rotational velocity (G1)	[ucd=phys.veloc.rotat]
+#Column	vsini	(I3)	? Projected rotational velocity from the literature	[ucd=phys.veloc.rotat]
+#Column	Teff	(I5)	? Adopted effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teff	(I2)	? Reference for Teff (G2)	[ucd=meta.ref;pos.frame]
+#Column	logLstar	(F5.2)	? Stellar luminosity obtained from the Gaia parallax (Gaia Collaboration 2018A&A...616A...1G, Cat. I/345)	[ucd=phys.luminosity]
+#Column	SpType	(a20)	Spectral type ((Be) indicates classical Be star)	[ucd=src.spType]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_MNRAS_485_3457_table3:
+#Name: J/MNRAS/485/3457/table3
+#Title: Additional rotational variables identified from the light curves of the Kepler and K2 missions
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(A14)	Star name from KIC/EPIC	[ucd=meta.id;meta.main]
+#Column	OName	(a12)	Other name	[ucd=meta.id]
+#Column	VarType	(a11)	Assigned variability type (GCVS type in parenthesis from Samus et al. 2017ARep...61...80S, Cat. B/gcvs)	[ucd=meta.note;src.var]
+#Column	Vmag	(F6.3)	Apparent V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	nurot	(F6.3)	Presumed rotational frequency (in cycles/d)	[ucd=em.freq;src.var]
+#Column	Arot	(I5)	Amplitude of the periodogram peak	[ucd=src.var.amplitude]
+#Column	S/N	(I2)	Signal to noise ratio of the periodogram peak	[ucd=meta.note]
+#Column	NH	(I1)	Number of visible harmonics	[ucd=meta.number]
+#Column	ve	(I3)	Derived equatorial rotational velocity (G1)	[ucd=phys.veloc.rotat]
+#Column	vsini	(I3)	Projected rotational velocity from the literature	[ucd=phys.veloc.rotat]
+#Column	Teff	(I5)	Adopted effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teff	(I2)	Reference for Teff (G2)	[ucd=meta.ref;pos.frame]
+#Column	logLstar	(F5.2)	Stellar luminosity obtained from the Gaia parallax (Gaia Collaboration 2018A&A...616A...1G, Cat. I/345)	[ucd=phys.luminosity]
+#Column	SpType	(a22)	Spectral type ((Be) indicates classical Be star)	[ucd=src.spType]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]

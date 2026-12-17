@@ -1,0 +1,235 @@
+index,bibcode,titleTags,abstractSource,openalex,abstractTags,abstractSHA256,frontPage,pageTags,scanHash
+0,2020A&A...639A..67N,,OpenAlex DOI,https://openalex.org/W3038805112,,d69334601ce8365539a1ede25f4479e27bbbd6ab8e296f176d24411446c48567,,,
+1,2019MNRAS.487.5922G,chem,OpenAlex DOI,https://openalex.org/W2953158121,"time,chem",3fbf901bd7b530156ab358b10e431d138aace54ba17cf9c9c9c8814e91382e7d,,,
+2,1993yCat.3135....0C,,unavailable,,,,,,
+3,2020ApJ...903L..39C,,OpenAlex DOI,https://openalex.org/W3095913095,,1b00e71149cf33de80ede73df4bc2ebf5266d3ef699926edb86407eb0ae25cce,,,
+4,2020A&A...642A.101P,chem,OpenAlex DOI,https://openalex.org/W3085653961,"field,oscillation,chem",adae16983edc605f266a1a17851473c5edda073d01e93b0464325e81ea6a6e4e,,,
+5,2019A&A...627A.138A,,OpenAlex DOI,https://openalex.org/W2960941892,,06544e15c5fe59b40f7c6d74271dbb697b79e2694183cd529b277660770fe332,,,
+6,2019AstBu..74...66G,field,unavailable,,,,,,
+7,2019MNRAS.490.3158C,,OpenAlex DOI,https://openalex.org/W2979075583,,9e6d79ff13d4ffba57a97fed5f2ad67b1e43faab720bb1d60c201309b9abaf6a,,,
+8,2021MNRAS.501.3568C,,OpenAlex DOI,https://openalex.org/W3106732897,,b1ae2644b951dfdd6161354d460cf78038f299fd6e002bd8b8a7d4b6d6c9401c,,,
+9,2022PASJ...74.1356T,,OpenAlex DOI,https://openalex.org/W4297988650,,34c790aa0fbc7d44320e35bdca64e6595c4f92b63316305ef184870f1001e882,,,
+10,2022MNRAS.515..339P,,OpenAlex DOI,https://openalex.org/W4281755015,"time,radio",3b285bc3fa9bc0334426d363695500cdec7bed5a5a03cd4764fc14b60e73feca,,,
+11,2021ApJS..254...42B,,OpenAlex DOI,https://openalex.org/W3165598534,time,352e1b4681b285a88715ba1ef9c6bbc452915f7e11b7888c5b298d33258d21b4,,,
+12,2022MNRAS.512.1658B,,OpenAlex DOI,https://openalex.org/W4213012707,radio,ca7d44f7ed933850bc8500d7b457bc2ecea5298a6c1e3021351d81941ce78108,,,
+13,2020A&A...639A..64R,,OpenAlex DOI,https://openalex.org/W3102774733,time,08ac4a97baab85330d53c79c46cb6cb76e60acc5c11df15daa7007e2fe781d45,,,
+14,2018A&A...620A.172Z,,OpenAlex DOI,https://openalex.org/W2895940847,,8a5ba391a8ef4ce9472cd245a5edc8482fd6ce1839c22f526aa8e99aa9f28d5d,,,
+15,2022ApJS..263....1R,,OpenAlex DOI,https://openalex.org/W4280496125,,7a13aaa26ed0a278f3996087fde3fb629a27d46a7dbbf877577ba1644dd075aa,,,
+16,2023A&A...671A..24D,,OpenAlex DOI,https://openalex.org/W4315566085,field,a74b5432b7c5963cf1bbc55d38b5f5520919c73375b597da7a3e70c03fa8cc5f,,,
+17,2020MNRAS.491.2280S,,OpenAlex DOI,https://openalex.org/W2987499710,,70ff6c9b5f7d2687b29fdd6929290296b09d3a6a46701ce1ad5881b3a12bf6f9,,,
+18,2023RAA....23i5024R,field,OpenAlex DOI,https://openalex.org/W4384942655,field,e9d8c8c4cb838c5e4bb8e58b721115e9bfb60032aa47fb873e2c225f53180569,,,
+19,2019A&A...623A..72K,,OpenAlex DOI,https://openalex.org/W4288485590,time,528dbcd5542e6e0ec6235174d1965cd062cf414f7a195ea96000bbda6054c8a8,,,
+20,1997A&A...323L..49P,,unavailable,,,,opening,,b8878a3b6493787c6144b81012776eb3182ae200c572076f5e8e72838a212e26
+21,2007A&A...474..653V,,OpenAlex DOI,https://openalex.org/W2133725650,,585ad4ad16253ecd5c1d1fddfec7dd640320f5083e9480de1865b269a4904011,,,
+22,2007AJ....133..545R,,OpenAlex DOI,https://openalex.org/W2031508485,,3bde4125fd8bdb2fb4c4893e2383959a2b7f8144f88f673d6c07c9788589e2c7,,,
+23,2022A&A...660A..34V,,OpenAlex DOI,https://openalex.org/W3205473006,time,8b4c3123814bcef9b85c01a2830cffb15c6f32aeff4b6fa1263cf80f8693386d,,,
+24,2005yCat.3244....0G,time,unavailable,,,,,,
+25,2023AJ....166..236D,,OpenAlex DOI,https://openalex.org/W4388531932,,1b49444625dadcae3244058114249cadf5485a6f7c81d117de5f0f9ab528db70,,,
+26,2021MNRAS.504.2968P,,OpenAlex DOI,https://openalex.org/W3138845139,,44e9f8396df92a47cceeaa47f812b632e7fd886859e9953c48de14f3529cfbd1,,,
+27,2022MNRAS.517.4497D,,OpenAlex DOI,https://openalex.org/W4306796159,,55d7188b81056cb00f34493aa615988920777a310aff9d392f3bfeecc617a75f,,,
+28,2023ApJS..266...41P,,OpenAlex DOI,https://openalex.org/W4380986031,time,f37b2c5accfa6ebcd2791ea09569c99068d2d95842b81dcf7c4984e32e02eca4,,,
+29,2014ASPC..485..223B,,unavailable,,,,opening,,471a0f72fcf15b80ece48711d3321a02f45b387dd86e8f72e83bd28bc24586e5
+30,2007A&A...461..991M,,OpenAlex DOI,https://openalex.org/W2006402130,radio,7de7d9574c2031ee7dfe27073a18d885b09f8c48199fc1da63eed9e22ba4a0d3,,,
+31,2007PASP..119..407T,,OpenAlex DOI,https://openalex.org/W1997315052,,0a4ab48efc8a6a41a6d3f647f157444c58bf5ffc96c2b361b4bde9920bef24e0,,,
+32,2001A&A...380...19J,,OpenAlex DOI,https://openalex.org/W1970612607,,0e16ab5ed624ef053f9b1d5d642f6d4ab52d1addf51c5692d79903465152e174,,,
+33,2007A&A...475..585A,,OpenAlex DOI,https://openalex.org/W2165812277,,d126d5448df4dfd3d310e64f8999148842efeab6ac42c5b2d310b6869efdffc7,,,
+34,2006A&A...445.1081R,,OpenAlex DOI,https://openalex.org/W1965377577,time,e5ff40e82c54d3cfac933fc5023bb60d15da59f29be46f57eabf2c87d68391e3,,,
+35,2006AstL...32..759G,,OpenAlex DOI,https://openalex.org/W2009289389,,3274a38ed1ff97c31a2bdd20e41913835797c917cd7abbe5ad7573e936f42cb1,,,
+36,2008A&A...481..705B,,OpenAlex DOI,https://openalex.org/W2132682722,radio,010570052795e7bbba8665f4b3247f2effdf4992e939611eb87ed65730c69077,,,
+37,2007AstBu..62..319G,target,OpenAlex DOI,https://openalex.org/W1981132359,"target,field,time,chem",ed8e96dc06b7d0b574c3d292e50073de6d96ed2f6bc2ca1d5d83bbe48fdfbbdd,,,
+38,2008ApJ...682L.105O,,OpenAlex DOI,https://openalex.org/W2081741667,,b31eee5f07fee9f79c50d105b9b1dc742c17e39f1be79e21b2fbb8c77e4060f1,,,
+39,2007MNRAS.381..308B,radio,OpenAlex DOI,https://openalex.org/W2107832109,radio,031f7d17e75815cde3edb9bb00f3c4138091f88f8c4d9ed8c7f6ae88da516b4c,,,
+40,2008ApJ...683.1045H,time,OpenAlex DOI,https://openalex.org/W2091321226,time,a38ba4aee06823549ace319b52673b11a348154d4a4350fd01f8a29c0889ece8,,,
+41,2008A&A...491..545N,chem,OpenAlex DOI,https://openalex.org/W2010330193,chem,2ce88aa3cd082c3524402b408cd9cfa30b0555e9c51c63d58f03d6022ce7a047,,,
+42,2008A&A...492..463O,,OpenAlex DOI,https://openalex.org/W2096685046,,2124fbe242a841746d92e5ea695eb59a6d58c15ee277d335af873fc503c81595,,,
+43,2007AstBu..62..244G,"field,chem",OpenAlex DOI,https://openalex.org/W2070773797,"field,time,chem",52224fe9158eff0e7c75610fca7193f9118e34a0f961060edd0c35ff089520f6,,,
+44,2009A&A...499..789B,,OpenAlex DOI,https://openalex.org/W2112442951,radio,998d14d1322aad31d6f623bbbd948f99cc68a64863fc658dee657540b9b15b30,,,
+45,2009A&A...503..129M,,OpenAlex DOI,https://openalex.org/W2152812549,radio,74b86076bfadc681903fdaf4d659a6f3064c68f225921e6e1fab8a77bb53fbd9,,,
+46,2006MNRAS.367.1551B,,OpenAlex DOI,https://openalex.org/W2026751719,,75b2ae2bb13301468f22566b88e0639de1243dd585d2d7bd1ca86c7f7f99034c,,,
+47,2005A&A...435..141M,,OpenAlex DOI,https://openalex.org/W1978744366,radio,3d3817edf5b229b8a9b161c7a9583e220388203c318d2692af966094ca994e9a,,,
+48,2005A&A...443..175B,,OpenAlex DOI,https://openalex.org/W2133231861,radio,46b68bef2a0b6fdbb924e8cc954b187ed9c3d24187a48c6b7a258e10cd5a6ebf,,,
+49,2005AJ....129..809S,time,OpenAlex DOI,https://openalex.org/W2018421179,time,6013de8f6d74a33c7d551d9b288732c02381f1df051bfb5a3d26cd8f844c44b0,,,
+50,2004A&A...414..699C,,OpenAlex DOI,https://openalex.org/W2107661340,,37de6e709316452894eaaaaf309efec157f3c5b3e9076398c22369633fa2f663,,,
+51,2004A&A...426..567M,,OpenAlex DOI,https://openalex.org/W2153112901,radio,96be3108c157fe74b3edddeee49fa948c07155bee3a704e4731f4422c3328aac,,,
+52,2004ApJ...614..745H,,OpenAlex DOI,https://openalex.org/W2016177642,,932e0baa673c279e755906082f384251bc11d7463ffd7891005ea81f637ce3ec,,,
+53,2004ApJ...615..323S,,OpenAlex DOI,https://openalex.org/W2028850287,,0d9666e091e05b25c18cf423b3040431995ad96444cc4dc071c0946d5c678d89,,,
+54,2004ApJS..152..251V,,OpenAlex DOI,https://openalex.org/W2086348625,,788158b9a3c1978db7e6a3fd3b00f8dcfc01e91b8ff99a7e1bcc9f7ffb549fd3,,,
+55,2003A&A...405..591M,,OpenAlex DOI,https://openalex.org/W2119553512,"field,radio",91818e021a1fbe9761644f34727aa75de042a0ebb0a953b60b284c49b7424ab7,,,
+56,2003A&A...407..631B,"field,chem",OpenAlex DOI,https://openalex.org/W4297900708,"field,chem",acaa3835b41b3e01db15c0a6b3563277d254d150f0b06c64dfeac21e32683b53,,,
+57,2003MNRAS.339..735B,,OpenAlex DOI,https://openalex.org/W2155072755,,a76948688098678809223ffb36afb54bc1e136b3b5a9ce2e1a70ce6e00b7b3cb,,,
+58,2002A&A...382..291M,,OpenAlex DOI,https://openalex.org/W2115492297,radio,5a2ddde43555bbaac75e926fd5c13465ad97bb97d0d3e79a3fe1f1eb48bdc61e,,,
+59,2002A&A...383.1011M,,OpenAlex DOI,https://openalex.org/W2067386817,radio,f16d71c30b9f3ad46e061c22a403ad9fa37758dde6076e6766d597be3b7b7753,,,
+60,2002A&A...385.1042B,,OpenAlex DOI,https://openalex.org/W2086530584,radio,660eb2d9461dbcbb6ff7bdee364174b8c940e8746f3a64e093c70389f6260852,,,
+61,2002A&A...387..295K,,OpenAlex DOI,https://openalex.org/W1982985879,radio,18daf3329510f4a72b919175a2522aaff85d547fbbff52ba4f70b75741a13740,,,
+62,2002A&A...387..635M,,OpenAlex DOI,https://openalex.org/W2099683512,radio,ce80614f87b97e9d9d3c8575e91e3b7832e4db2bff1b37f1e9a1c1017d06206e,,,
+63,2002A&A...388..355M,,OpenAlex DOI,https://openalex.org/W2151115655,radio,70a4f4f2ec806cd658881c6ddb2fef0d71f162058854ab7ed70aff2bf8057cba,,,
+64,2002A&A...396..225B,,OpenAlex DOI,https://openalex.org/W2086739276,,a72d3e9d65c89df784ad94e1b57f6507133e772aaea7a3dbf06371373a1b8604,,,
+65,2002ApJ...573..359A,time,OpenAlex DOI,https://openalex.org/W1968752805,"time,chem",d05e95aa62fdce71004eb30d6be2c43eba809846d765ded394b871f025326565,,,
+66,2002NewA....7..495C,chem,unavailable,https://openalex.org/W1997389013,,,,,
+67,2001A&A...367..521P,,OpenAlex DOI,https://openalex.org/W1973594330,,e9be4dc81ada2ba509f417831efc3c5e19f2324d88bd598df698aac40510388f,,,
+68,2001A&A...371..260M,,OpenAlex DOI,https://openalex.org/W2001683596,,af92edb4db64d7bbd261ab2cfb742f510fba0c85cb2e3d93a05f43f0fb2e73d9,,,
+69,2001A&A...374..280M,,OpenAlex DOI,https://openalex.org/W2153372731,,84a660d2adfcaeb6b19a4d3ff661c6011401425d69d5f8c2be15fc45de4197d7,,,
+70,2000A&A...359..138T,,unavailable,,,,opening,,b35930be7c56474e2036f512f778935471116d083133bfeaee0502eb6bb8fd3f
+71,2000MNRAS.311..317C,,OpenAlex DOI,https://openalex.org/W2073748462,,215a5729e0ce77e289364d4a5bae17f46c5aac0b36a4be561dc3cfea4f6fc518,,,
+72,1999A&A...348..728R,,unavailable,,,,opening,,5f03d6a6f1e9d38f4da068f672dae35cf248e6f50f50957b8e85736ed0936647
+73,1999A&A...351..554H,chem,unavailable,,,,opening,"field,chem",5b87a0d843a2bc8aa73cfc6adf5eac46000602120dd6e6be03911525a3b20dba
+74,1999MNRAS.308..493C,,OpenAlex DOI,https://openalex.org/W2142522849,time,c287d6dac0a69e2306528283f573d8d2f29cbb218cbd987e2222ea4fc7fd7c8b,,,
+75,1999PASP..111.1426B,,OpenAlex DOI,https://openalex.org/W1968326069,,d96eb9296e6c6bfa1335e0e062525d4a05f23a4070513e016d5b20500051cf36,,,
+76,1999Msngr..95....8K,,unavailable,,,,ocr,,7f926144b0016b4d4c6d779af9e9aff82d9be9d517a55dcb0b342dff57a0e206
+77,1998A&A...336..953G,chem,unavailable,,,,opening,chem,7d68c2a655025d0d79e94c0587bb9c3c72fa26a2b287091f3f76a8521af779ac
+78,1998A&AS..130..455V,,OpenAlex DOI,https://openalex.org/W2064653568,"field,chem",2255628920d9aed6353a8971c17bd46964459c9b52d3b3b33a22febc7e34d625,,,
+79,1998A&AS..132...93A,chem,OpenAlex DOI,https://openalex.org/W2134965427,"field,time,chem",0e88a92452fe0aa84e5c85ccc15ca66e053fb04de6d64043664c9639eb5cabc2,,,
+80,1998ApJ...507...46S,,OpenAlex DOI,https://openalex.org/W2146293885,,0ac94d1ce5602b56f4b5238c0ccb2f334b7af9f37adaf802c2e58b6f45054219,,,
+81,1997A&A...325.1125L,"field,chem",unavailable,,,,opening,"field,time,chem",440ac85bd071fb14967377a752cab74e599ddd34ecab0a29c1bb096cea525fc8
+82,1997A&AS..124..299C,,OpenAlex DOI,https://openalex.org/W2149691576,,b94e085eb6247a9c5c92d200e2484e5ecd92bf1236d3434aada6d26009e26e6b,,,
+83,1997PNAOJ...5....1Y,,unavailable,,,,,,
+84,1996A&AS..118..481B,,unavailable,,,,ocr,time,dfb84140d33791f5449c2f9dcc152101d2b3f078f36eed65f2f58c5a0c16bde0
+85,1995A&AS..109..177W,radio,unavailable,,,,ocr,"time,radio",59f52946facb472bf462a2717b68a03c2f288c930df8f7a2645beb44fd506eb7
+86,1995ApJ...446L..23B,time,OpenAlex DOI,https://openalex.org/W2058366924,time,4b646e320b4553541845f52f17b3f6f61db117eb9f478afa9de95d124adc6504,,,
+87,1994AJ....108.2203D,"field,radio,chem",OpenAlex DOI,https://openalex.org/W2016585307,"field,radio,chem",a5b5775cbb3098fba9051443e766c92e9062576839a1fd1536f3f705a5c9a19c,,,
+88,1994PASP..106..566H,,OpenAlex DOI,https://openalex.org/W4255263852,,aecb4fac442dadd8282f5301340d4c2645c700e134065f2f6f37e9bf99ff62c4,,,
+89,1994BSAO...38..152G,chem,unavailable,,,,,,
+90,1992A&AS...95..273C,,unavailable,,,,ocr,field,981b573ef2200bbe9164e1d09f514add38c38a89a12fbb9ff5b1bd7e4194bfeb
+91,1992ApJ...393..341L,"radio,chem",OpenAlex DOI,https://openalex.org/W2062508708,"field,time,radio,chem",c1ef9ecb3f08f77ad207eeab963af1750b1d87b053b40b1d7be6a6d648881d14,,,
+92,1992PASP..104..533H,,OpenAlex DOI,https://openalex.org/W1991502431,,e4d84a8a34ce65bae385f93df686ecf4e772a1d8a977f4e5cf8833156f77f13a,,,
+93,1992JApA...13..175K,,unavailable,https://openalex.org/W1995565305,,,ocr,"field,time,chem",908b2e41c3dd1a37cd7860be2ae3056139b4e62a6fb039a0fc0fcc9f0068ce5f
+94,1991AJ....101...18G,,OpenAlex DOI,https://openalex.org/W1980881722,,0e629303d69d6d4c166207a7839ec1018f21c01661a81a8807484d61bcf3d543,,,
+95,1991Ap&SS.183...91T,,unavailable,https://openalex.org/W1971501548,,,ocr,,683eef5e94b763debc0fa10d1752b1e5b6a7559cfee93925f13b72db7f914293
+96,1989ApJ...339..926G,,OpenAlex DOI,https://openalex.org/W1994414383,,8b54cb8fcd7f2201c825036aa5712d4c5f71988587d359f1ba4043721aaf61a9,,,
+97,1989KFNT....5e..51P,,unavailable,,,,,,
+98,1988PASP..100..801H,,OpenAlex DOI,https://openalex.org/W2046378023,,e5f5f098ebb52b8b8c914eebe29df02b71435a671a5047321ff3c3bcaf49a22c,,,
+99,1988PASP..100..973G,,OpenAlex DOI,https://openalex.org/W1977668880,,39d04d72f68fd7263ad80d5332e0d2d1005788f2c715d0967590b807c272e2ed,,,
+100,1987ApJ...322..902D,"field,radio,chem",OpenAlex DOI,https://openalex.org/W2085720473,"field,time,radio,chem",6e01542ac41b7d8c3c224a38df46dd97ca7010f32ea8dc89ccafb5a203eefddf,,,
+101,1987AISAO..25...13G,chem,unavailable,,,,,,
+102,1987Ap&SS.134..381F,chem,unavailable,https://openalex.org/W2025423303,,,ocr,"time,chem",61798af18e0b57373ef2ec58f7fbbf6faf41bf662453611b085e083dd5f4f85e
+103,1986A&AS...64..205G,,unavailable,,,,ocr,time,814e4a805c9851c9aed3a460985e43484bb9702fdbdf8b9e3fe89d02b0457078
+104,1986AISAO..21...30L,chem,unavailable,,,,,,
+105,1986AISAO..22...39G,chem,unavailable,,,,,,
+106,1986AISAO..23...37G,"field,chem",unavailable,,,,,,
+107,1985A&A...142..189T,,unavailable,,,,ocr,"time,chem",85b01eb650e6920b709f452096ce5c30330cb09882ac5e88cbde04cefa28d35c
+108,1985A&AS...59..145C,,unavailable,,,,ocr,field,60de86d63a7fa5f1c613e032ccdf88aea5333d225bb67d85bcbfbf5c897f959f
+109,1985ApJS...59...33P,,OpenAlex DOI,https://openalex.org/W2088716254,field,dfbc8d872d52b2e9657e8f5e4af7d778c1ef0dece2cfa03fa01cda86a388edaa,,,
+110,1985AbaOB..59...83B,,unavailable,,,,,,
+111,1985AISAO..20...37G,,unavailable,,,,,,
+112,1985IAUS..111..469H,,unavailable,,,,ocr,,8b18a43c0473c3bb53283d3fea03149ef6c61ffaefec38b28b581691d937facb
+113,1984A&A...133..154W,,unavailable,,,,ocr,"time,radio",f865cbe8788842f6ce2ce81c87d26c2dc65c1451af4ae8f8580ea6c08ab5e266
+114,1984A&A...138..493M,"field,chem",unavailable,,,,ocr,"target,field,chem",2b705aa580f5a0129cc844b2cee6b0e86b93279ee8e7f1be278bf4e6e4eced98
+115,1984A&AS...56..221T,,unavailable,,,,ocr,,570010cc2d3463ddd9168342be6621faf79e5c183772255f537e30f79ecc6a21
+116,1984ApJS...54..259T,,OpenAlex DOI,https://openalex.org/W2025935461,time,1001331cdd7902fd8af911a28f1e048683512849ed2c9af97c9c0d9b17ba54b6,,,
+117,1983A&AS...53...91G,chem,unavailable,,,,ocr,"field,time,chem",261adab8c05b3ceb270a4c47a60dcbcb2f65ef73f657230e9a3fc853c13da05f
+118,1983ApJS...53..151B,"field,chem",OpenAlex DOI,https://openalex.org/W2051567850,"field,chem",88edab369a80d7b7ef16e95172daf3d427e3ce1b53162d729f2a29e136901098,,,
+119,1983BICDS..24....7G,,unavailable,,,,ocr,time,ad84b01ad05da8c61a3f9fc01f68ef04d83c5fa5950b8a6c728ccdd8c2bb14bc
+120,1983IBVS.2311....1M,time,unavailable,,,,ocr,time,2efa770c9c4ebceb66e47bf4dd34283dfd868265c3c972a1cccac170f6c3c2c1
+121,1982A&A...114...23H,chem,unavailable,,,,ocr,"field,time,chem",c83523d3dcec8a26a9ad34a695a857fcd634a04b9249b424e45758a4cf43d5d0
+122,1982A&AS...47..199N,,unavailable,,,,ocr,,08bd0b7a2fa8c903c13894d70fc08fa3e205ae0ae71957ebec5358cb19dc0762
+123,1982A&AS...49..109S,,unavailable,,,,ocr,time,1e6e8156badde4be2c85dbcbf62bef1da59ac738fc31db4bb88f8898597fd491
+124,1982ApJ...262..142M,,OpenAlex DOI,https://openalex.org/W1986392094,,eaf6b1b09d3ebc315b3e29024b48db01e789652773bbc1966dd5efc927a89254,,,
+125,1981A&AS...44..137S,,unavailable,,,,ocr,"field,chem",84d6addcf5fe265c8fc7d1915cf844c512e8cc046977cd17202802a89b25d2f8
+126,1981ApJS...45...73C,,OpenAlex DOI,https://openalex.org/W2018495666,,a3119dfc9c827c3c26ae01dd34c87282a27782db5706abada14d54ad4df7d95f,,,
+127,1981ApJS...45...83C,,unavailable,,,,opening,time,7fb441e8d0717f5ba48331d52194cc0791550068bf3519bfad684a81b990894b
+128,1981MNRAS.197..941T,,unavailable,,,,opening,,9f7c9db4cd6447ad505a0e067029f17a24341350364b33a74fbc72d6507fffb8
+129,1980A&A....81..142J,,unavailable,,,,ocr,"field,time,chem",d3a86cecbe76ac908a484e2e7339036f24f8afc3f3d19963bbadcab3c22b7fd9
+130,1980A&A....91..221H,,unavailable,,,,ocr,,381862ce7b61c16a79574e31fee0a5b7948f59e0317b1b033f59fab8891724f6
+131,1980A&AS...40..129P,,unavailable,,,,ocr,,efa1b302500c666b8d86b89ffcdacbaeb0f1ed95090ae3482118e4ffc545bc06
+132,1980A&AS...40..207C,,unavailable,,,,ocr,"time,chem",13e210e7109cc27684e4a7b05671190260d0abd0ee70742e7d498764d6c6111f
+133,1980AJ.....85..836W,chem,unavailable,,,,ocr,"field,time,chem",685a9205b35a3748bb0ee6ad236dfa66ad7e9a25085c58b35365c0c15f7bfa42
+134,1980BICDS..19....2P,,unavailable,,,,ocr,,4191093b98e6298d2b94568dc9942de3c3ba4be97caaaf24c86c1b12f1c2c7a0
+135,1979A&AS...35..313P,"time,chem",unavailable,,,,ocr,"time,chem",ea097316f826998c4a6ccd415fb27ff83be3e86733793c198ace6dc07165dd67
+136,1979AJ.....84...96T,,unavailable,,,,opening,,330ef69fb8a2253d1af7f98405757e95f3949e15ee15114e7cda3ebf386f177c
+137,1979PASP...91..507C,,unavailable,,,,opening,,9999a3e5f8c64caed04c3e4fbd4a8dd94aed7aac9b76f7c521bcea6d17721ba4
+138,1979PASJ...31..473T,,unavailable,,,,ocr,"time,chem",02a20be4b773fde9b80eaa12990ce54d72dcad36a0336e980ad965c3af6ec29d
+139,1978AJ.....83.1377T,,unavailable,,,,opening,,5d40dbc87fdc22eabd25fa40690550d73339cb88bddb4edda3dff452ccf05699
+140,1978ApJ...223..509B,,unavailable,,,,opening,time,0480569ca11f2d2dfe056f2a2e1c8712c65aa3841b6482b9d1fccebd7fa82025
+141,1978ApJS...36..173T,,unavailable,,,,opening,field,c53128ce7a31b1c2b196729adbd4c35760b4899a99a83d9e33ea00b9411dc693
+142,1978ApJS...37..371W,time,unavailable,,,,opening,"field,time,chem",ba27bc3a9d8d3fc9a4cf5e21288f0c182bdc42c5141552b1646584d09cd4a3e1
+143,1977A&A....54..137L,,unavailable,,,,ocr,"oscillation,time",90d49e33a76b4a37ada8d935e8e9fe6a94fea732b1bdaf5f148e629b7f1433c7
+144,1977ApJS...35..461B,,unavailable,,,,opening,"target,time",7d41240552cfd0d1b1724bdc52dd6e4483089ab1a3240ddb3e322d8cc4c4f6f5
+145,1976ApJS...32....7B,,unavailable,,,,opening,"time,chem",11907fc0597903381fa4c19660e3543078081fa5258a500676dc05e68491fe5d
+146,1976PDAO...14..379A,,unavailable,,,,ocr,"time,chem",72434e067eef3ad20b928f6e406484bc6e121c894f13ceb606f0c78e2e33c335
+147,1975A&A....41..451K,,unavailable,,,,ocr,target,4f2bf096e6c417751f781f2569bcf8ca1daf8e1d2e2781298c43022390047a76
+148,1975PASP...87...37E,,unavailable,,,,opening,time,b704afae354f19cfd738780ba5e5ca0859b4fa38576b715cc29bd762e5e8bbe5
+149,1974AJ.....79..642O,,unavailable,,,,opening,time,9471e30c47cff23551cce2ca5d74e540954bb45870b9a2b17a4d851db0dc7053
+150,1974ApJ...194...65W,,unavailable,,,,opening,"field,time,chem",ad6c030d05098dd85e3cf61e1b40c296fefb46015975feae731a745fde180021
+151,1974PASP...86...80O,,unavailable,,,,opening,,68e07318e2b5d655125b181a9abf21e6bb1227888daf4289d22d0a57b848813f
+152,1973ApJS...26...37N,,unavailable,,,,opening,,94aff6cc5ae25c5e654feff556ed2c5ee8f339b19bcddf57ef9fd7bf53b7b3ca
+153,1972AJ.....77..750C,,unavailable,,,,opening,"time,chem",ea420b1eabcd60c9d57cc6b7e485ddaead19e9cb4c6a345267487c9cd2804c60
+154,1971ApJ...166...95S,,unavailable,,,,opening,,c43f595f55f0c81fd696d02702d02ac144f757a0e973c0bf356524e35f7d2841
+155,1970ApJ...159..165H,,unavailable,,,,opening,target,84d33c5633d5dd916c233cd3859f5018593afa4d4b3ee06df352a4562aa801ba
+156,1970ApJ...160..429P,,unavailable,,,,opening,radio,9cf27b1bbd3ee7f1e589512fdae2ac78ef35bc8ddc1e9b9ea5dba96f4797be62
+157,1970ApJS...22..177T,,unavailable,,,,opening,,60739db487bc2261a935ca3bdcb7721a8829ca5b0769c5982ba7b71d5429c85b
+158,1969ApJ...157.1101G,,unavailable,,,,opening,"radio,chem",0228e89ff505277b8cd121712d6d234369e7d01f2c9a40e6922b851a1a7ec186
+159,1969ApJ...157.1279S,,unavailable,,,,opening,,432446ce616713a9d680ecf2cbcd298b5119f3db86abca447befb93fa7eb0c9b
+160,1964ApJ...140..689O,,unavailable,,,,opening,,094c90c0ce2ad9212204dc6551acb43eb285f0a1b268c14dba78f2bee32d8055
+161,1963ApJ...137..530C,,unavailable,,,,opening,,1bdaeae03d4c126a7f87b1c9b4d407b5da2eb57edb957e7c09777a497d204cb8
+162,1962BOTT....3...37H,,unavailable,,,,,,
+163,1961ApJS....6..253I,,unavailable,,,,opening,time,c2d0771b2e85774c2b315693e53e91dca519d7ed15f2c4c287abeb4fe0a21064
+164,1926ApJ....64....1F,,unavailable,,,,opening,,b2a994a3ac6dff349033c404793b532eedd2fc806900b0649910730fa7b85f7b
+165,2007MNRAS.382.1105W,time,Semantic Scholar DOI,,"time,chem",acb6a8d88eddcbd59e4c8e0a26cebacc415f3756d381e7b056f7eee532f1350e,opening,"field,time,chem",7c1412bedf8bdc7c4411cabf634b9732b78036a3c504d7148b4f5bb0ce63d7a1
+166,2005AJ....130.1652R,,Semantic Scholar DOI,,,567269a247a6beda65926b53ac38de7110c2e88f9ddd20573880a059714eba9a,,,
+167,2003AJ....125.2531R,,unavailable,,,,,,
+168,2010ApJ...711..303Y,,Semantic Scholar DOI,,,c739740ebffda97e71e180ad21ea8687417e65ab2b625376a05393fefbe27892,,,
+169,2008MNRAS.389..869E,,Semantic Scholar DOI,,time,31c1cf6debddf32f76c4427712a7eaf033d8ce5ba6e9e2085008520e81cb6069,opening,time,ccfab1ae5fc85f64157d564bf58530bc822e8afe19450e312b5db5b64b6f68d5
+170,2010ApJ...723..658O,,Semantic Scholar DOI,,,260e45068423c2809fd9d40edd4cc5dda17896d23117ac5ac0832dbccbc70e82,,,
+171,2010A&A...522A..85S,chem,Semantic Scholar DOI,,"time,chem",9a5111bf0080f1fd892ccbd8a51de019abb370205a8b87c69d483fca8fdf42a3,,,
+172,2011A&A...525A..71W,,Semantic Scholar DOI,,,7659b8e446b0b887d27ba3b9fe9d9fdaeaa7563ebb1e811ce6fa0458a59b7e42,,,
+173,2011MNRAS.410..190T,,Semantic Scholar DOI,,"time,chem",b70d11afb98c2006fda08831f4b5272d0aa53e032102857345b962bb7ad6339d,,,
+174,2010A&A...516A..29V,,unavailable,,,,,,
+175,2011A&A...531A.172W,,Semantic Scholar DOI,,,753a28208ec7a32a04a74555f71c72bebab484bb1786036086b8e5bf00b7fd36,,,
+176,1972ApJ...171...79K,target,unavailable,,,,opening,"target,field,time,chem",ed5f74c98b47e33b363ed3e5d06571424127074c247fa6c2efb05d65e6074bf6
+177,1986A&A...159..175N,target,unavailable,,,,ocr,target,f24b2e42afc2586077c40083345fc4faeb36a58d0e3cb84a512afb504eb38eee
+178,2009MNRAS.394.1338B,"field,chem",unavailable,,,,opening,"field,time,chem",904cee17ebaca0fca08edbe55453b53a9ecc422ec576b4fdb47b04c4394530c1
+179,2010A&A...515A.111S,,Semantic Scholar DOI,,time,95769f8481960c3e66c095bbb5d39aeffccbb59a2a360de516da1aea2d2bdadb,,,
+180,2012A&A...538A.143K,,Semantic Scholar DOI,,,32d1147cf8d76a86e8ad7b648c1d07d8bb2e4996ded9b95e99e18fd22de4eee0,,,
+181,2009A&A...498..961R,,unavailable,,,,,,
+182,1991A&AS...89..429R,,unavailable,,,,ocr,"field,time,chem",e0a6711fd5e30494fcd4cf0431f543f1844a8d1b868ed4c04877d620aef613ac
+183,2012MNRAS.420..757W,"field,chem",Semantic Scholar DOI,,"field,time,chem",8b4757b2697e3a8639caf974ed8b518848f14d6e1ef94bfed2064f06d5e503b5,,,
+184,2012A&A...543A..86N,,Semantic Scholar DOI,,,742d128574e3ed72dd3d149803fc5d9cd884c714219baddaa871339f43118cb1,,,
+185,2012MNRAS.423..478A,,Semantic Scholar DOI,,time,6be4fe0bbc1403180c5b2c7137ed683aac34c14558ee8c7991729c60cf778a34,,,
+186,2012A&A...544A.140A,,Semantic Scholar DOI,,radio,35682bed369d7bbe74f79352a8ba5c5bdbdde67754e9fe98852b994e3cda628f,,,
+187,2010AJ....139.1242V,,Semantic Scholar DOI,,,5cb0bfc80735813fdec4e62be3374f0930374abbcaac17ab848fb021031d93e4,,,
+188,2011A&A...530A..93V,,Semantic Scholar DOI,,,86d4aaa95bd32c6d2bea0189aff6c407d6d27a7d5b51cd270c2e43ca12dc0298,,,
+189,2013A&A...549A...8B,,Semantic Scholar DOI,,time,858153bc051d5cb89255659701971fcea80739a20e02153a79f87ae089e160b5,,,
+190,2013A&A...553A.104M,,unavailable,,,,,,
+191,2013ApJ...773..133R,,Semantic Scholar DOI,,,bf4f73a3d3e291f4c4372bf8ef062e18988b490cf172da409eefb94fa5b97ccb,,,
+192,1993Ap&SS.203...53H,,unavailable,,,,ocr,,a824686324873716e35c949afb498eece560fc69b2249ee70e016a536b925162
+193,2012A&A...544A..31V,,Semantic Scholar DOI,,"time,radio",833736f916f47838741f29038ddf38bd8ec147bb2a16c87787cb704cce1464ae,,,
+194,2002yCat.2237....0D,,unavailable,,,,,,
+195,2012A&A...546A..61D,,Semantic Scholar DOI,,,2621cf9ab54419f0c1db9d6a699331e5625b426864448dff805bab80b181879c,,,
+196,2014A&A...563A..63H,,Semantic Scholar DOI,,radio,d8f3e000fde220830d474c01084ec4b382feeeb33b82b6e7e27ac0861764c50b,,,
+197,2012MNRAS.427..343M,,Semantic Scholar DOI,,,f16aaa12e333d2df57acfa1c2aefffdfba4bfb186cc3ee18921a7a6b46d18331,,,
+198,2014A&A...571A..73R,,unavailable,,,,,,
+199,2015A&A...574A..64I,,Semantic Scholar DOI,,,89250c5738ba0df1b90aa512059a688b7b63c3808e1f41fb2b3e25218fc48ed6,,,
+200,2015MNRAS.447..446W,,Semantic Scholar DOI,,,cec49dd37f836b34c23d8ea2ccf1a89ee57496459940049fb1829e65e8737459,,,
+201,2014A&A...567A..26L,,unavailable,,,,,,
+202,2014A&A...565A.117C,,Semantic Scholar DOI,,time,c0dfafaee9ea272ad29938b9d9f010f0eb49d3b6981ddf45e87f6de1b1085584,,,
+203,2015A&A...580A..23P,,Semantic Scholar DOI,,,fc5d8f706432067bad41a6e4a3ddc2c6d597af8336864cbc4df4ab34717cd4ca,,,
+204,2017MNRAS.467.3759T,,Semantic Scholar DOI,,,334e1446cbd0d85ebadf3b32869f2d9d13166f37044624651ae831c68017b220,,,
+205,2015AJ....150..204J,,unavailable,,,,,,
+206,2015MNRAS.452.2911A,,Semantic Scholar DOI,,,c527cf25a92107c551c2aaac7e0f2c133d7f16307ff36b7ffd332db8bf596199,,,
+207,1999MSS...C05....0H,,unavailable,,,,,,
+208,2012AstL...38..694G,,Springer DOI,,time,470bdbddec7a5099b61b293c487884cf24398e0cc93b57b1b3ad8b5af0c0783a,,,
+209,2015MNRAS.454.1086J,,unavailable,,,,,,
+210,1953GCRV..C......0W,,unavailable,,,,,,
+211,1998A&AS..129..431H,,unavailable,,,,,,
+212,1973AJ.....78..738C,,unavailable,,,,opening,time,360a23b50958030428be6b5c104314012cc1db7d941a7a14b7af5349d9d5c45e
+213,1977A&AS...27..443G,,unavailable,,,,ocr,,305d0049523281cedbea9a15ddcad0298e9aa6fbcdaebaed6e457b61ebfd75bf
+214,1995A&AS..114..269D,,unavailable,,,,ocr,time,014d0da020a099b2388084a553f85d4dd6c091fc0d9a24d4a9a41da9c7d43b29
+215,2016A&A...591A.118S,,Semantic Scholar DOI,,,2003e7302cacf81cb57c44bde75c39093b73f7c776ad40fa2d2d2568addc0760,,,
+216,2016A&A...592A.103W,,Semantic Scholar DOI,,,e57057e296a824066e194f0098bbce68562e3a592c44c01589e569f31a3206fe,,,
+217,2016A&A...596A..48K,,unavailable,,,,,,
+218,2017AJ....153..144O,"field,time",unavailable,,,,,,
+219,2018MNRAS.474.1572H,,Semantic Scholar DOI,,"field,time",ab79c2069c4b2ced0e4bbbb7e5b77516698527e6ea23a48441ed2ad89bb6f9cb,,,
+220,2018A&A...611A..32K,,Crossref DOI,,,95f8ea1448cbb296ffeafede1053ff8375ee536689cf1df0c568b5267c7c6693,,,
+221,2016ApJ...826..171G,,Crossref DOI,,,b3b6755357bdce2fb7a8c544b4f16dbb23a9c0e8a11c826d850385288b7d448a,,,
+222,2017A&A...602A..53S,,Semantic Scholar DOI,,time,17c38637e9889a8632a299b2b49cef8d24d7fb42eff272cf58d9e7715c209290,,,
+223,2016PASP..128k5005F,,Semantic Scholar DOI,,"field,time",6df4143dc32e123294e1b4f4a344802d1bb15182a817fa4d083779b8233b77f2,,,
+224,2018A&A...615A.167C,,Crossref DOI,,"time,radio",f332d3a1e9e1113ca09b0eddab1435ba57b3d9165767ed64822fddd449330c7d,,,
+225,2020MNRAS.494.3342L,,Crossref DOI,,"time,chem",ee426bca5fb8e04bd1468ef8bd915e07829eb8aa4d021052023dcd2758df511f,,,
+226,2019ApJ...870...42R,,Crossref DOI,,,f1c856c4216e3793d83c5ef4843598369629d0b40c2fff67c2e7e8bf247bea65,,,
+227,2017AJ....153...16S,,Crossref DOI,,,35efc0df2260dd20edfdf743028c61cdc7c6ac5205f37eb5bfffc274efd436ab,,,
+228,2020A&A...634A.133G,,Crossref DOI,,,01ca73a63f23ef3defadc1c2b1c49a65ca8e2721ad1dba8242dc9e8a67b7b229,,,
+229,2019MNRAS.483..299G,,Semantic Scholar DOI,,,5b2d68b72acadd71186b57d2fde09dd204e0d2a4c5680bafffd4200f1f2e9946,,,
+230,2025A&A...697A..98B,,Crossref DOI,,time,20f85536a2f510a8570c2ef3efdb48f10dbd1416ebd97637cc0141381e5e5155,,,
+231,2021ApJ...917...23K,,Crossref DOI,,,300c828b8230bc61c440f028a53f9d700dfbac0dbd19f8e8c38fe7600ee224c4,,,
+232,2024A&A...686A.164W,"field,radio",Crossref DOI,,"field,time,radio",c18606481415f0e9dba055a966f08e31077c5ba0b728b317fefc95083745db92,,,
+233,2023MNRAS.519.5472M,,Crossref DOI,,,10d806aede7ab58ef1271ee452df1fda621008d7acb4397f16d008b6013ac23c,,,

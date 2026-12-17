@@ -1,0 +1,59 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T18:04:03 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T18:04:03	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2Fother%2FAstBu%2F74.66&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_1033007402
+#Name: J/other/AstBu/74.66
+#Title: Main sequence magnetic stars properties (Glagolevskij, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/other/astbu/74.66	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/other/astbu/74.66	    IVOID of underlying data collection
+#INFO	creator=Glagolevskij Yu.V.	    First author or institution
+#INFO	cites=bibcode:2019AstBu..74...66G	    Article or Data origin sources
+#INFO	journal=AstB	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/other/AstBu/74.66	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/dv/hekgg	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-03-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_other_AstBu_74_66_table1:
+#Name: J/other/AstBu/74.66/table1
+#Title: Catalog of fundamental parameters of magnetic stars
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Name	(A9)	Name of star	[ucd=meta.id;meta.main]
+#Column	m_Name	(A1)	[AB] Multiplicity index on Name	[ucd=meta.code.multip]
+#Column	Pec	(a7)	Peculiarity type	[ucd=src.spType]
+#Column	Teff	(I5)	Effective temperature	[ucd=phys.temperature.effective]
+#Column	n_Teff	(A1)	[?:] Teff determination flag (1)	[ucd=meta.note]
+#Column	Mbol	(F5.2)	? Absolute bolometric magnitude	[ucd=phys.magAbs.bol]
+#Column	n_Mbol	(A2)	[+V?: ] Mbol determination flag (2)	[ucd=meta.note]
+#Column	logg	(F5.2)	? Surface gravity	[ucd=phys.gravity]
+#Column	n_logg	(A1)	[*V:] logg determination flag (3)	[ucd=meta.note]
+#Column	R	(F5.2)	? Radius	[ucd=phys.size.radius]
+#Column	n_R	(A2)	[*V?: ] R determination flag (3)	[ucd=meta.note]
+#Column	logt	(F5.2)	? Age of the star	[ucd=time.age]
+#Column	M	(F5.2)	? Mass	[ucd=phys.mass]
+#Column	n_M	(A1)	[?V] M determination flag (3)	[ucd=meta.note]
+#Column	Bs	(I5)	? Average surface magnetic field	[ucd=phys.magField]
+#Column	n_Bs	(A1)	[:*] Bs determination flag (4)	[ucd=meta.note]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+_r	recno	Name	m_Name	Pec	Teff	n_Teff	Mbol	n_Mbol	logg	n_logg	R	n_R	logt	M	n_M	Bs	n_Bs	Simbad	_RA	_DE
+arcsec	 	 	 	 	K	 	mag	 	[cm/s2]	 	Rsun	 	[yr]	Msun	 	gauss	 	 	deg	deg
+-----	--------	---------	-	-------	-----	-	-----	--	-----	-	-----	--	-----	-----	-	-----	-	------	---------	---------
+ 0.01	     589	HD 224926	 	He-w   	13400	 	-1.80	  	 3.85	 	 3.68	  	 7.99	 3.86	 	     	 	Simbad	000.45603	-03.02751
+

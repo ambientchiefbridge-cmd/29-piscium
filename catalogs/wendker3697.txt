@@ -1,0 +1,5 @@
+VIII/99  Seq 3697
+29 Psc          HR 9087                 23 59 15.615   -03 18 20.81   (SAO)
+HD 224926
+4885       <0.20        0.       ( 616)    03/84-09/86;
+616 =1987ApJ...322..902D DRAKE,S.A.,ABBOTT,D.C.,BASTIAN,T.S. ET AL. 1987, ASTROPHYS.J. 322, 902

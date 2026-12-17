@@ -1,0 +1,100 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:38:26 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:38:26	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F623%2FA72&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_36230072
+#Name: J/A+A/623/A72
+#Title: Binarity of Hipparcos stars from Gaia pm anomaly (Kervella+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/623/a72	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/623/a72	    IVOID of underlying data collection
+#INFO	creator=Kervella P.	    First author or institution
+#INFO	cites=bibcode:2019A&A...623A..72K	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/623/A72	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36230072	    Dataset identifier that can be used for citation
+#INFO	publication_date=2020-11-04	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_623_A72_hipgpma:
+#Name: J/A+A/623/A72/hipgpma
+#Title: Proper motion anomaly of Hipparcos stars
+#Column	_r	(F2)	Distance from center (0000-003)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	HIP	(I6)	Hipparcos catalog number	[ucd=meta.record;phys.atmol.number;meta.table]
+#Column	GDR2	(I19)	Gaia DR2 source number	[ucd=meta.id]
+#Column	Name	(a21)	Common name	[ucd=meta.id]
+#Column	DMS	(I1)	[0/1] Set to 1 for stars present in the Hipparcos Double and Multiple catalog (I/239/h_dm_com)	[ucd=meta.code]
+#Column	DT	(A1)	[FIL] Type of DMS catalog solution (1)	[ucd=meta.code]
+#Column	DQ	(A1)	[ABCD] Quality of DMS catalog solution (2)	[ucd=meta.code]
+#Column	W	(I1)	[0/1] Set to 1 if in the WDS catalog (B/wds)	[ucd=meta.code]
+#Column	Vmag	(F6.3)	? V band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	Gmag	(F8.5)	Gaia G band magnitude	[ucd=phot.mag;em.opt]
+#Column	e_Gmag	(F7.4)	Standard error on Gaia G band magnitude	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	2MASS K band magnitude	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	Standard error on 2MASS K band magnitude	[ucd=stat.error;phot.mag]
+#Column	E(B-V)	(F6.3)	E(B-V) color excess	[ucd=phot.color.excess]
+#Column	r_E(B-V)	(A1)	[S] Reference for E(B-V) color excess (3)	[ucd=meta.ref;pos.frame]
+#Column	SpType	(a22)	Spectral type from CDS Simbad	[ucd=src.spType]
+#Column	PlxHip	(F7.2)	Hipparcos 2 (van Leeuwen 2007) parallax	[ucd=pos.parallax]
+#Column	e_PlxHip	(F6.2)	Standard error on Hip2 parallax	[ucd=stat.error]
+#Column	PlxG2	(F7.3)	Gaia DR2 parallax (ZP corrected)	[ucd=pos.parallax.trig]
+#Column	e_PlxG2	(F6.3)	Standard error on Gaia DR2 parallax	[ucd=stat.error]
+#Column	epsi	(F6.3)	Gaia DR2 excess noise (epsilon)	[ucd=stat.fit.param]
+#Column	RUWE	(F7.3)	Gaia DR2 renormalizer unit weight error	[ucd=stat.weight]
+#Column	RV	(F8.3)	Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(F7.3)	? Standard error on radial velocity	[ucd=stat.error]
+#Column	r_RV	(A3)	Reference of radial velocity (4)	[ucd=meta.ref;pos.frame]
+#Column	pmHGRAH	(F9.3)	Hip-Gaia proper motion in RA direction (pmRA*cosDE) at epoch 1991.25	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmHGRAH	(F6.3)	Standard error on Hip-Gaia PM in RA direction at epoch 1991.25	[ucd=stat.error]
+#Column	pmHGDEH	(F9.3)	Hip-Gaia proper motion in declination direction at epoch 1991.25	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmHGDEH	(F6.3)	Standard error on Hip-Gaia PM in Dec direction at epoch 1991.25	[ucd=stat.error]
+#Column	PMaRAH	(F8.3)	Hip-HG proper motion anomaly in RA direction at epoch 1991.25	[ucd=pos.pm;arith.diff]
+#Column	e_PMaRAH	(F7.3)	Standard error on Hip-HG PMa in RA direction at epoch 1991.25	[ucd=stat.error]
+#Column	PMaDEH	(F8.3)	Hip-HG proper motion anomaly Hip-HG in Dec direction at epoch 1991.25	[ucd=pos.pm;arith.diff]
+#Column	e_PMaDEH	(F7.3)	Standard error on Hip-HG PMa in Dec direction at epoch 1991.25	[ucd=stat.error]
+#Column	PMaH	(F6.2)	Signal-to-noise ratio of Hip-HG PMa	[ucd=pos.pm;arith.diff]
+#Column	BinH	(I1)	[0/1] Hip PMa binary flag (=1 for PMaH>3)	[ucd=meta.code]
+#Column	pmHGRAG	(F9.3)	Hip-Gaia proper motion in RA direction (pmRA*cosDE) at epoch 2015.5	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmHGRAG	(F6.3)	Standard error on Hip-Gaia PM in RA direction at epoch 2015.5	[ucd=stat.error]
+#Column	pmHGDEG	(F9.3)	Hip-Gaia proper motion in declination direction at epoch 2015.5	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmHGDEG	(F6.3)	Standard error on Hip-Gaia PM in Dec direction at epoch 2015.5	[ucd=stat.error]
+#Column	PMaRAG	(F8.3)	GDR2-HG proper motion anomaly in RA direction at epoch 2015.5	[ucd=pos.pm;arith.diff]
+#Column	e_PMaRAG	(F6.3)	Standard error on GDR2-HG PMa in RA direction at epoch 2015.5	[ucd=stat.error]
+#Column	PMaDEG	(F8.3)	GDR2-HG proper motion anomaly Hip-HG in Dec direction at epoch 2015.5	[ucd=pos.pm;arith.diff]
+#Column	e_PMaDEG	(F6.3)	Standard error on GDR2-HG PMa in Dec direction at epoch 2015.5	[ucd=stat.error]
+#Column	PMaG2	(F6.2)	Signal-to-noise ratio of GDR2-HG PMa	[ucd=pos.pm;arith.diff]
+#Column	BinG2	(I1)	[0/1] GDR2 PMa binary flag (=1 for PMaG2>3)	[ucd=meta.code]
+#Column	dVt	(F10.2)	Tangential velocity anomaly	[ucd=phys.veloc.transverse]
+#Column	e_dVt	(F10.2)	Standard error on tangential velocity dVt	[ucd=stat.error]
+#Column	dVtPA	(F6.2)	Position angle of velocity anomaly vector	[ucd=pos.posAng]
+#Column	e_dVtPA	(F5.2)	Standard error on PA of dVt vector	[ucd=stat.error]
+#Column	OrbG2	(F6.3)	Radius of orbit with period corresponding to Gaia DR2 observing window duration	[ucd=phys.size.radius]
+#Column	M1	(F7.3)	Mass of primary star	[ucd=phys.mass]
+#Column	e_M1	(F6.3)	Standard error on mass of primary	[ucd=stat.error]
+#Column	r_M1	(A3)	Reference for mass of primary (5)	[ucd=meta.ref;pos.frame]
+#Column	R1	(F9.3)	Radius of primary star	[ucd=phys.size.radius]
+#Column	e_R1	(F7.3)	Standard error on radius of primary star	[ucd=stat.error]
+#Column	r_R1	(A4)	Reference for radius of primary (6)	[ucd=meta.ref;pos.frame]
+#Column	M2n	(F10.2)	Mass of secondary normalized to 1 au	[ucd=phys.mass]
+#Column	E_M2n	(F9.2)	Positive error bar on M2n	[ucd=stat.error;stat.max]
+#Column	e_M2n	(F9.2)	Negative error bar on M2n	[ucd=stat.error]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F4)	Right Ascension (J2000) from I/239/hip_main	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F4)	Declination (J2000) from I/239/hip_main	[ucd=pos.eq.dec;meta.main]
+_r	recno	HIP	GDR2	Name	DMS	DT	DQ	W	Vmag	Gmag	e_Gmag	Kmag	e_Kmag	E(B-V)	r_E(B-V)	SpType	PlxHip	e_PlxHip	PlxG2	e_PlxG2	epsi	RUWE	RV	e_RV	r_RV	pmHGRAH	e_pmHGRAH	pmHGDEH	e_pmHGDEH	PMaRAH	e_PMaRAH	PMaDEH	e_PMaDEH	PMaH	BinH	pmHGRAG	e_pmHGRAG	pmHGDEG	e_pmHGDEG	PMaRAG	e_PMaRAG	PMaDEG	e_PMaDEG	PMaG2	BinG2	dVt	e_dVt	dVtPA	e_dVtPA	OrbG2	M1	e_M1	r_M1	R1	e_R1	r_R1	M2n	E_M2n	e_M2n	Simbad	_RA	_DE
+arcsec	 	 	 	 	 	 	 	 	mag	mag	mag	mag	mag	mag	 	 	mas	mas	mas	mas	mas	 	km/s	km/s	 	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	 	 	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	mas/yr	 	 	m/s	m/s	deg	deg	au	Msun	Msun	 	Rsun	Rsun	 	Mjup	Mjup	Mjup	 	deg	deg
+--	--------	------	-------------------	---------------------	-	-	-	-	------	--------	-------	------	------	------	-	----------------------	-------	------	-------	------	------	-------	--------	-------	---	---------	------	---------	------	--------	-------	--------	-------	------	-	---------	------	---------	------	--------	------	--------	------	------	-	----------	----------	------	-----	------	-------	------	---	---------	-------	----	----------	---------	---------	------	----	----
+ 0	     145	   145	2448177130188111232	29 Psc               	0	 	 	0	 5.094	 5.09359	 0.0018	 5.438	 0.020	 0.006	S	B7III-IV              	   7.18	  0.30	  7.166	 0.265	 0.668	  0.926	  22.879	  4.200	A12	   18.072	 0.014	  -10.189	 0.009	   1.008	  0.320	   0.529	  0.160	  3.18	1	   18.072	 0.014	  -10.189	 0.009	   0.813	 0.502	   0.376	 0.277	  1.56	0	    592.66	    379.12	 65.19	23.55	 2.469	  4.498	 0.225	G00	    3.797	  0.190	K04 	     50.81	    31.64	    28.79	Simbad	0000	-003
+

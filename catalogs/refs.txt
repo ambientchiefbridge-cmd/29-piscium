@@ -1,0 +1,1 @@
+https://simbad.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+ref.bibcode%2Cref.title%2Cref.doi+from+ident+join+has_ref+on+ident.oidref%3Dhas_ref.oidref+join+ref+on+has_ref.oidbibref%3Dref.oidbib+where+ident.id%3D%27HD+224926%27

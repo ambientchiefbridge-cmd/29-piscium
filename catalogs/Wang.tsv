@@ -1,0 +1,56 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:23:31 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:23:31	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F686%2FA164&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_36860164
+#Name: J/A+A/686/A164
+#Title: Magnetic activity of radio stars (Wang+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/686/a164	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/686/a164	    IVOID of underlying data collection
+#INFO	creator=Wang Y.	    First author or institution
+#INFO	cites=bibcode:2024A&A...686A.164W	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/686/A164	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36860164	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_686_A164_table1:
+#Name: J/A+A/686/A164/table1
+#Title: Parameters of TESS radio stars
+#Column	_r	(F6.3)	Distance from center (000.456030000-03.027510000)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TESS	(A4)	Display the TIC data (Cat. IV/38)	[ucd=meta.ref.url]
+#Column	TIC	(a15)	TESS ID, TIC NNNNNNNNN	[ucd=meta.id;meta.main]
+#Column	Sample	(I1)	[1/2] Sample id	[ucd=meta.id;src.sample]
+#Column	RAJ2000	(F13.9)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F13.9)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	TESSMAG	(F12.8)	TESS magnitude	[ucd=phot.mag;em.opt]
+#Column	Teff	(F13.7)	? Effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F11.8)	? Surface gravity	[ucd=phys.gravity]
+#Column	Radius	(F13.8)	? Radius	[ucd=phys.angSize;src]
+#Column	Mass	(F6.3)	? Mass	[ucd=phys.mass]
+#Column	[Fe/H]	(F11.8)	? Metallicity [Fe/H]	[ucd=phys.abund.Z]
+#Column	Age	(F6.3)	? Age	[ucd=time.age]
+#Column	Per	(F15.9)	? Rotation and/or orbital period	[ucd=time.period]
+#Column	Dist	(F14.8)	? Gaia distance	[ucd=pos.distance]
+#Column	RV	(F6.2)	? Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	Bin	(A6)	Single or binary star flag, single or binary	[ucd=meta.code]
+#Column	Evol	(a13)	Evolutionary stage	[ucd=meta.code.class]
+_r	recno	TESS	TIC	Sample	RAJ2000	DEJ2000	TESSMAG	Teff	logg	Radius	Mass	[Fe/H]	Age	Per	Dist	RV	Bin	Evol
+arcsec	 	 	 	 	deg	deg	mag	K	[cm/s2]	Rsun	Msun	[-]	Gyr	d	pc	km/s	 	
+------	--------	----	---------------	-	-------------	-------------	------------	-------------	-----------	-------------	------	-----------	------	---------------	--------------	------	------	-------------
+ 0.014	    1029	TESS	TIC 287153570  	1	000.456029751	-03.027506021	  5.24229002	13994.0000000	           	             	      	           	      	    1.090712969	              	      	single	-
+

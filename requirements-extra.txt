@@ -1,0 +1,4 @@
+-r requirements.txt
+requests==2.34.2
+astropy==8.0.3
+PyMuPDF==2.2

@@ -1,0 +1,193 @@
+source,order,mode,days,offset,n,total,rank,fraction
+own,3,standard,0.75,0,31,20000,1,5e-05
+own,3,standard,0.75,0.25,32,20000,13,0.00065
+own,3,standard,0.75,0.5,33,20000,1,5e-05
+own,3,standard,0.75,0.75,33,20000,1,5e-05
+own,3,standard,1.5,0,16,20000,1,5e-05
+own,3,standard,1.5,0.25,18,20000,2,0.0001
+own,3,standard,1.5,0.5,17,20000,2,0.0001
+own,3,standard,1.5,0.75,17,20000,1,5e-05
+own,3,standard,2.5,0,11,2048,1,0.00048828125
+own,3,standard,2.5,0.25,11,2048,2,0.0009765625
+own,3,standard,2.5,0.5,11,2048,2,0.0009765625
+own,3,standard,2.5,0.75,11,2048,2,0.0009765625
+own,3,standard,4,0,7,128,1,0.0078125
+own,3,standard,4,0.25,7,128,1,0.0078125
+own,3,standard,4,0.5,7,128,1,0.0078125
+own,3,standard,4,0.75,8,256,1,0.00390625
+own,3,slow harmonics,0.75,0,31,20000,1,5e-05
+own,3,slow harmonics,0.75,0.25,32,20000,13,0.00065
+own,3,slow harmonics,0.75,0.5,33,20000,1,5e-05
+own,3,slow harmonics,0.75,0.75,33,20000,1,5e-05
+own,3,slow harmonics,1.5,0,16,20000,1,5e-05
+own,3,slow harmonics,1.5,0.25,18,20000,3,0.00015
+own,3,slow harmonics,1.5,0.5,17,20000,1,5e-05
+own,3,slow harmonics,1.5,0.75,17,20000,1,5e-05
+own,3,slow harmonics,2.5,0,11,2048,1,0.00048828125
+own,3,slow harmonics,2.5,0.25,11,2048,2,0.0009765625
+own,3,slow harmonics,2.5,0.5,11,2048,2,0.0009765625
+own,3,slow harmonics,2.5,0.75,11,2048,2,0.0009765625
+own,3,slow harmonics,4,0,7,128,1,0.0078125
+own,3,slow harmonics,4,0.25,7,128,1,0.0078125
+own,3,slow harmonics,4,0.5,7,128,1,0.0078125
+own,3,slow harmonics,4,0.75,8,256,1,0.00390625
+own,1,standard,0.75,0,31,20000,1,5e-05
+own,1,standard,0.75,0.25,32,20000,27,0.00135
+own,1,standard,0.75,0.5,33,20000,1,5e-05
+own,1,standard,0.75,0.75,33,20000,1,5e-05
+own,1,standard,1.5,0,16,20000,1,5e-05
+own,1,standard,1.5,0.25,18,20000,4,0.0002
+own,1,standard,1.5,0.5,17,20000,5,0.00025
+own,1,standard,1.5,0.75,17,20000,2,0.0001
+own,1,standard,2.5,0,11,2048,2,0.0009765625
+own,1,standard,2.5,0.25,11,2048,3,0.00146484375
+own,1,standard,2.5,0.5,11,2048,4,0.001953125
+own,1,standard,2.5,0.75,11,2048,2,0.0009765625
+own,1,standard,4,0,7,128,1,0.0078125
+own,1,standard,4,0.25,7,128,1,0.0078125
+own,1,standard,4,0.5,7,128,1,0.0078125
+own,1,standard,4,0.75,8,256,2,0.0078125
+own,1,slow harmonics,0.75,0,31,20000,2,0.0001
+own,1,slow harmonics,0.75,0.25,32,20000,22,0.0011
+own,1,slow harmonics,0.75,0.5,33,20000,2,0.0001
+own,1,slow harmonics,0.75,0.75,33,20000,1,5e-05
+own,1,slow harmonics,1.5,0,16,20000,1,5e-05
+own,1,slow harmonics,1.5,0.25,18,20000,4,0.0002
+own,1,slow harmonics,1.5,0.5,17,20000,6,0.0003
+own,1,slow harmonics,1.5,0.75,17,20000,10,0.0005
+own,1,slow harmonics,2.5,0,11,2048,2,0.0009765625
+own,1,slow harmonics,2.5,0.25,11,2048,4,0.001953125
+own,1,slow harmonics,2.5,0.5,11,2048,6,0.0029296875
+own,1,slow harmonics,2.5,0.75,11,2048,5,0.00244140625
+own,1,slow harmonics,4,0,7,128,1,0.0078125
+own,1,slow harmonics,4,0.25,7,128,2,0.015625
+own,1,slow harmonics,4,0.5,7,128,1,0.0078125
+own,1,slow harmonics,4,0.75,8,256,2,0.0078125
+own,5,standard,0.75,0,31,20000,1,5e-05
+own,5,standard,0.75,0.25,32,20000,3,0.00015
+own,5,standard,0.75,0.5,33,20000,2,0.0001
+own,5,standard,0.75,0.75,33,20000,1,5e-05
+own,5,standard,1.5,0,16,20000,1,5e-05
+own,5,standard,1.5,0.25,18,20000,6,0.0003
+own,5,standard,1.5,0.5,17,20000,2,0.0001
+own,5,standard,1.5,0.75,17,20000,1,5e-05
+own,5,standard,2.5,0,11,2048,1,0.00048828125
+own,5,standard,2.5,0.25,11,2048,2,0.0009765625
+own,5,standard,2.5,0.5,11,2048,1,0.00048828125
+own,5,standard,2.5,0.75,11,2048,2,0.0009765625
+own,5,standard,4,0,7,128,1,0.0078125
+own,5,standard,4,0.25,7,128,1,0.0078125
+own,5,standard,4,0.5,7,128,1,0.0078125
+own,5,standard,4,0.75,8,256,1,0.00390625
+own,5,slow harmonics,0.75,0,31,20000,1,5e-05
+own,5,slow harmonics,0.75,0.25,32,20000,4,0.0002
+own,5,slow harmonics,0.75,0.5,33,20000,3,0.00015
+own,5,slow harmonics,0.75,0.75,33,20000,1,5e-05
+own,5,slow harmonics,1.5,0,16,20000,1,5e-05
+own,5,slow harmonics,1.5,0.25,18,20000,12,0.0006
+own,5,slow harmonics,1.5,0.5,17,20000,2,0.0001
+own,5,slow harmonics,1.5,0.75,17,20000,1,5e-05
+own,5,slow harmonics,2.5,0,11,2048,1,0.00048828125
+own,5,slow harmonics,2.5,0.25,11,2048,3,0.00146484375
+own,5,slow harmonics,2.5,0.5,11,2048,1,0.00048828125
+own,5,slow harmonics,2.5,0.75,11,2048,1,0.00048828125
+own,5,slow harmonics,4,0,7,128,1,0.0078125
+own,5,slow harmonics,4,0.25,7,128,1,0.0078125
+own,5,slow harmonics,4,0.5,7,128,1,0.0078125
+own,5,slow harmonics,4,0.75,8,256,1,0.00390625
+SAP,3,standard,0.75,0,28,20000,1,5e-05
+SAP,3,standard,0.75,0.25,29,20000,2,0.0001
+SAP,3,standard,0.75,0.5,30,20000,3,0.00015
+SAP,3,standard,0.75,0.75,29,20000,1,5e-05
+SAP,3,standard,1.5,0,15,32768,6,0.00018310546875
+SAP,3,standard,1.5,0.25,16,20000,3,0.00015
+SAP,3,standard,1.5,0.5,15,32768,2,6.103515625e-05
+SAP,3,standard,1.5,0.75,16,20000,10,0.0005
+SAP,3,standard,2.5,0,9,512,1,0.001953125
+SAP,3,standard,2.5,0.25,10,1024,2,0.001953125
+SAP,3,standard,2.5,0.5,10,1024,4,0.00390625
+SAP,3,standard,2.5,0.75,11,2048,2,0.0009765625
+SAP,3,standard,4,0,7,128,2,0.015625
+SAP,3,standard,4,0.25,7,128,1,0.0078125
+SAP,3,standard,4,0.5,7,128,1,0.0078125
+SAP,3,standard,4,0.75,7,128,3,0.0234375
+SAP,3,slow harmonics,0.75,0,28,20000,1,5e-05
+SAP,3,slow harmonics,0.75,0.25,29,20000,2,0.0001
+SAP,3,slow harmonics,0.75,0.5,30,20000,3,0.00015
+SAP,3,slow harmonics,0.75,0.75,29,20000,2,0.0001
+SAP,3,slow harmonics,1.5,0,15,32768,4,0.0001220703125
+SAP,3,slow harmonics,1.5,0.25,16,20000,7,0.00035
+SAP,3,slow harmonics,1.5,0.5,15,32768,4,0.0001220703125
+SAP,3,slow harmonics,1.5,0.75,16,20000,16,0.0008
+SAP,3,slow harmonics,2.5,0,9,512,1,0.001953125
+SAP,3,slow harmonics,2.5,0.25,10,1024,2,0.001953125
+SAP,3,slow harmonics,2.5,0.5,10,1024,4,0.00390625
+SAP,3,slow harmonics,2.5,0.75,11,2048,3,0.00146484375
+SAP,3,slow harmonics,4,0,7,128,2,0.015625
+SAP,3,slow harmonics,4,0.25,7,128,1,0.0078125
+SAP,3,slow harmonics,4,0.5,7,128,1,0.0078125
+SAP,3,slow harmonics,4,0.75,7,128,3,0.0234375
+SAP,1,standard,0.75,0,28,20000,3,0.00015
+SAP,1,standard,0.75,0.25,29,20000,30,0.0015
+SAP,1,standard,0.75,0.5,30,20000,6,0.0003
+SAP,1,standard,0.75,0.75,29,20000,38,0.0019
+SAP,1,standard,1.5,0,15,32768,13,0.000396728515625
+SAP,1,standard,1.5,0.25,16,20000,10,0.0005
+SAP,1,standard,1.5,0.5,15,32768,30,0.00091552734375
+SAP,1,standard,1.5,0.75,16,20000,27,0.00135
+SAP,1,standard,2.5,0,9,512,2,0.00390625
+SAP,1,standard,2.5,0.25,10,1024,4,0.00390625
+SAP,1,standard,2.5,0.5,10,1024,3,0.0029296875
+SAP,1,standard,2.5,0.75,11,2048,7,0.00341796875
+SAP,1,standard,4,0,7,128,2,0.015625
+SAP,1,standard,4,0.25,7,128,2,0.015625
+SAP,1,standard,4,0.5,7,128,2,0.015625
+SAP,1,standard,4,0.75,7,128,3,0.0234375
+SAP,1,slow harmonics,0.75,0,28,20000,4,0.0002
+SAP,1,slow harmonics,0.75,0.25,29,20000,41,0.00205
+SAP,1,slow harmonics,0.75,0.5,30,20000,5,0.00025
+SAP,1,slow harmonics,0.75,0.75,29,20000,119,0.00595
+SAP,1,slow harmonics,1.5,0,15,32768,9,0.000274658203125
+SAP,1,slow harmonics,1.5,0.25,16,20000,13,0.00065
+SAP,1,slow harmonics,1.5,0.5,15,32768,28,0.0008544921875
+SAP,1,slow harmonics,1.5,0.75,16,20000,34,0.0017
+SAP,1,slow harmonics,2.5,0,9,512,1,0.001953125
+SAP,1,slow harmonics,2.5,0.25,10,1024,5,0.0048828125
+SAP,1,slow harmonics,2.5,0.5,10,1024,4,0.00390625
+SAP,1,slow harmonics,2.5,0.75,11,2048,6,0.0029296875
+SAP,1,slow harmonics,4,0,7,128,3,0.0234375
+SAP,1,slow harmonics,4,0.25,7,128,3,0.0234375
+SAP,1,slow harmonics,4,0.5,7,128,1,0.0078125
+SAP,1,slow harmonics,4,0.75,7,128,3,0.0234375
+SAP,5,standard,0.75,0,28,20000,1,5e-05
+SAP,5,standard,0.75,0.25,29,20000,1,5e-05
+SAP,5,standard,0.75,0.5,30,20000,1,5e-05
+SAP,5,standard,0.75,0.75,29,20000,1,5e-05
+SAP,5,standard,1.5,0,15,32768,1,3.0517578125e-05
+SAP,5,standard,1.5,0.25,16,20000,1,5e-05
+SAP,5,standard,1.5,0.5,15,32768,1,3.0517578125e-05
+SAP,5,standard,1.5,0.75,16,20000,2,0.0001
+SAP,5,standard,2.5,0,9,512,1,0.001953125
+SAP,5,standard,2.5,0.25,10,1024,2,0.001953125
+SAP,5,standard,2.5,0.5,10,1024,2,0.001953125
+SAP,5,standard,2.5,0.75,11,2048,1,0.00048828125
+SAP,5,standard,4,0,7,128,1,0.0078125
+SAP,5,standard,4,0.25,7,128,1,0.0078125
+SAP,5,standard,4,0.5,7,128,1,0.0078125
+SAP,5,standard,4,0.75,7,128,2,0.015625
+SAP,5,slow harmonics,0.75,0,28,20000,1,5e-05
+SAP,5,slow harmonics,0.75,0.25,29,20000,1,5e-05
+SAP,5,slow harmonics,0.75,0.5,30,20000,1,5e-05
+SAP,5,slow harmonics,0.75,0.75,29,20000,1,5e-05
+SAP,5,slow harmonics,1.5,0,15,32768,2,6.103515625e-05
+SAP,5,slow harmonics,1.5,0.25,16,20000,1,5e-05
+SAP,5,slow harmonics,1.5,0.5,15,32768,1,3.0517578125e-05
+SAP,5,slow harmonics,1.5,0.75,16,20000,4,0.0002
+SAP,5,slow harmonics,2.5,0,9,512,1,0.001953125
+SAP,5,slow harmonics,2.5,0.25,10,1024,2,0.001953125
+SAP,5,slow harmonics,2.5,0.5,10,1024,2,0.001953125
+SAP,5,slow harmonics,2.5,0.75,11,2048,1,0.00048828125
+SAP,5,slow harmonics,4,0,7,128,2,0.015625
+SAP,5,slow harmonics,4,0.25,7,128,1,0.0078125
+SAP,5,slow harmonics,4,0.5,7,128,1,0.0078125
+SAP,5,slow harmonics,4,0.75,7,128,2,0.015625

@@ -1,0 +1,54 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T17:24:44 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T17:24:44	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F268%2F16%2Ftable1&-c=0.45603+-3.02751&-c.rs=45&-out.all=1&-out.max=50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.456030-03.027510,rs=45.	
+#Constraint -out.max=50
+
+#RESOURCE=yCat_22680016
+#Name: J/ApJS/268/16
+#Title: Slowly pulsating B stars from TESS, LAMOST & Gaia DR3 (Shi+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/268/16	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/268/16	    IVOID of underlying data collection
+#INFO	creator=Shi X.-D.	    First author or institution
+#INFO	cites=bibcode:2023ApJS..268...16S	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/268/16	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bb-8c-g	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_268_16_table1:
+#Name: J/ApJS/268/16/table1
+#Title: The catalog of new slowly pulsating B-type (SPB) stars observed by TESS, LAMOST, and GAIA
+#Column	_r	(F5.2)	Distance from center (000.45603-03.02751)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I9)	[1940542/470555672] TESS identifier	[ucd=meta.id;meta.main]
+#Column	plx	(F5.2)	[0.26/3.4] Parallax (G1)	[ucd=pos.parallax.trig]
+#Column	Vmag	(F5.2)	[7.7/13.85] Apparent V band magnitude (G1)	[ucd=phot.mag;em.opt.V]
+#Column	Teff	(I5)	[10651/20975] Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	[66/717]? Uncertainty in Teff	[ucd=stat.error;phys.temperature.effective]
+#Column	r_Teff	(I1)	[1/3] Source flag for Teff (1)	[ucd=meta.ref;pos.frame]
+#Column	Be	(A3)	Be = H{alpha} emission-line profile detected from LAMOST	[ucd=src.class]
+#Column	logL	(F5.2)	[1.49/3.44] log luminosity	[ucd=phys.luminosity]
+#Column	OT	(A3)	Always "SPB"	[ucd=src.class]
+#Column	f_TIC	(A1)	C = may be contaminated by nearby stars in the TESS photometry apertures	[ucd=meta.code]
+#Column	Per	(F10.7)	[0.13/6.6] Period	[ucd=time.period]
+#Column	e_Per	(F10.7)	[1e-07/0.0002] Uncertainty in Per	[ucd=stat.error]
+#Column	Amp	(F5.2)	[0.19/18.72] Amplitude	[ucd=phot.mag]
+#Column	e_Amp	(F5.2)	[0.01/0.2] Uncertainty in Amp	[ucd=stat.error]
+#Column	X22	(I3)	Display data from Xiang+ 2022, J/A+A/662/A66 within 3"	[ucd=meta.ref.url]
+#Column	G21	(I3)	Display data from Guo+ 2021, J/ApJS/257/54 within 3"	[ucd=meta.ref.url]
+#Column	Gaia	(A4)	Display the Gaia DR3 data (I/355) within 3"	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Positions from TIC v8 (IV/38) (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Positions from TIC v8 (IV/38) (declination part)	[ucd=pos.eq.dec;meta.main]
